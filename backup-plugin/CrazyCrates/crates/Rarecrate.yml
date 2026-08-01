@@ -1,0 +1,632 @@
+Crate:
+  # https://docs.crazycrew.us/docs/plugins/crazycrates/misc/crate-types
+
+  # Make sure to check out the wiki for anything not explained here.
+  # https://docs.crazycrew.us/docs/category/crazycrates
+
+  # See CosmicCrate.yml to see how the Cosmic CrateType works.
+  CrateType: Rare
+  # Starting amount of keys when the player 1st joins.
+  StartingKeys: 0
+  # The amount of keys required to use the crate.
+  RequiredKeys: 1
+  # Max amount of crates that can be opened at once using /crates mass-open
+  Max-Mass-Open: 1
+  # If the crate shows in /crates.
+  # If the type is QuickCrate/CrateOnTheGo/FireCracker, They will not work as they require a Physical Crate.
+  InGUI: true
+  # Slot the item is in the GUI.
+  Slot: 15
+  # Enables/Disables the Broadcasts message when they open a crate.
+  OpeningBroadCast: true
+  # Message that is broadcast when opening the crate.
+  BroadCast: "%prefix%<bold><gold>%player%</bold><reset> <gray>is opening a <bold><aqua>Rare Crate</aqua></bold>"
+  # This section is related to commands opening when a crate is opened.
+  opening-command:
+    # If the commands should be sent or not.
+    toggle: true
+    # The commands to run when the crate opens.
+    # Supports all placeholderapi placeholders
+    # Supports %prefix which returns our prefix, %player% which uses the player name
+    commands:
+      - "put your command here."
+  sound:
+    # The sound options when the animation is cycling.
+    cycle-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "block.note_block.xylophone"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+    # The sound options when an item is clicked.
+    click-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "ui.button.click"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+    # The sound options when a crate ends.
+    stop-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "entity.player.levelup"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+  # A default message if the prize doesn't have any Messages
+  # i.e. Messages: [] or the value isn't there.
+  Prize-Message:
+    - "<gray>You have won <red>%reward% <gray>from <red>%crate%."
+  # A list of commands to run by default on every prize.
+  # If you do not want these commands to run, set this to []
+  Prize-Commands: []
+  # Global Settings
+  Settings:
+    # Handles settings related to the border
+    Border:
+      # Settings related to the glass border
+      Glass-Border:
+        Toggle: true # Should the glass border be enabled?
+    # Broadcast a message to the server
+    Broadcast:
+      # If the messages should be sent.
+      Toggle: true
+      # The messages to broadcast.
+      Messages:
+        - "<red>%player% won the prize <yellow>%reward%."
+      # If the player has this permission, they don't get the broadcast.
+      Permission: ""
+  # Item the crate is in the GUI
+  Item: "light_blue_shulker_box"
+  # The custom model data of the item, -1 is disabled.
+  Custom-Model-Data: -1
+  # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+  # Set this to blank for it to do nothing.
+  Model:
+    # The namespace i.e. nexo
+    Namespace: ""
+    # The id i.e. emerald_helmet
+    Id: ""
+  # If the crate in the main /crates is glowing or not.
+  Glowing: True
+  # Name of the item in the GUI.
+  Name: "<bold><aqua>Rare Crate</aqua></bold>"
+  # The lore of the item in the GUI.
+  Lore:
+    - "<gray>This crate contains strange objects."
+    - "<gray>You have <gold>%keys% keys <gray>to open this crate with."
+    - "<gray>You have opened this crate: <gold>%crate_opened% times"
+    - "<gray>(<yellow>!<gray>) Right click to view rewards."
+  Preview:
+    # The name of the inventory for the preview menu.
+    Name: "<bold><#55CFFF>Rare Crate Preview"
+    # Turn on and off the preview for this crate.
+    Toggle: true
+    # How many rows should the preview be? You can use 1-6.
+    Rows: 6
+    # Settings related to the glass in the preview.
+    Glass:
+      # Turn the glass border in the preview on and off.
+      Toggle: true
+      # The name of the border item.
+      Name: " "
+      # The custom model data of the item, -1 is disabled.
+      Custom-Model-Data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      Model:
+        # The namespace i.e. nexo
+        Namespace: ""
+        # The id i.e. emerald_helmet
+        Id: ""
+      # The item that shows in the border. Can be glass or any other item.
+      Item: "gray_stained_glass_pane"
+  tier-preview:
+    # Turn on and off the preview for this crate.
+    toggle: true
+    # How many lines the Tier Preview should have. Including Header and Bottom (Between 3 and 6)
+    rows: 5
+    # The glass border
+    glass:
+      # Turn the glass border in the preview on and off.
+      toggle: true
+      # The name of the border item.
+      name: " "
+      # The custom model data of the item, -1 is disabled.
+      custom-model-data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      model:
+        # The namespace i.e. nexo
+        namespace: ""
+        # The id i.e. emerald_helmet
+        id: ""
+      # The item that shows in the border. Can be glass or any other item.
+      item: "red_stained_glass_pane"
+  # Tier related settings only for Casino.
+  random:
+    # If the tiers should be random.
+    toggle: false
+    # The rows with pre-defined tiers.
+    types:
+      # Row 1
+      row-1: Basic
+      # Row 2
+      row-2: UnCommon
+      # Row 3
+      row-3: Rare
+  # Tiers are available in Cosmic and Casino crate types.
+  # The Tiers the rewards can be found in.
+  Tiers:
+    # The config name for the tier
+    Basic:
+      # The in-game name of the tier.
+      Name: "<dark_gray>Basic Tier"
+      # The in-game lore of the tier.
+      Lore:
+        - "<gray>A basic tier."
+        - "<red>%chance%%</red>"
+      # The item used for the secondary gui when you right-click for the preview.
+      Item: "chest"
+      # The custom model data of the item, -1 is disabled.
+      Custom-Model-Data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      Model:
+        # The namespace i.e. nexo
+        Namespace: ""
+        # The id i.e. emerald_helmet
+        Id: ""
+      # The lower the number, the less likely to win it.
+      Weight: 50.0
+      # The slot this item will be in the secondary gui.
+      Slot: 20
+    UnCommon:
+      # The in-game name of the tier.
+      Name: "<green>Uncommon Tier"
+      # The in-game lore of the tier.
+      Lore:
+        - "<green>An uncommon tier."
+        - "<red>%chance%%</red>"
+      # The item used for the secondary gui when you right-click for the preview.
+      Item: "chest"
+      # The custom model data of the item, -1 is disabled.
+      Custom-Model-Data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      Model:
+        # The namespace i.e. nexo
+        Namespace: ""
+        # The id i.e. emerald_helmet
+        Id: ""
+      # The lower the number, the less likely to win it.
+      Weight: 35.0
+      # The slot this item will be in the secondary gui.
+      Slot: 22
+    Rare:
+      # The in-game name of the tier.
+      Name: "<dark_red>Rare Tier"
+      # The in-game lore of the tier.
+      Lore:
+        - "<red>A rare tier."
+        - "<red>%chance%%</red>"
+      # The item used for the secondary gui when you right-click for the preview.
+      Item: "ender_chest"
+      # The custom model data of the item, -1 is disabled.
+      Custom-Model-Data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      Model:
+        # The namespace i.e. nexo
+        Namespace: ""
+        # The id i.e. emerald_helmet
+        Id: ""
+      # The lower the number, the less likely to win it.
+      Weight: 25.0
+      # The slot this item will be in the secondary gui.
+      Slot: 24
+  PhysicalKey:
+    # Name of the Key.
+    Name: "<bold><aqua>Rare Crate</aqua></bold>"
+    # The custom model data of the item, -1 is disabled.
+    Custom-Model-Data: -1
+    # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+    # Set this to blank for it to do nothing.
+    Model:
+      # The namespace i.e. nexo
+      Namespace: ""
+      # The id i.e. emerald_helmet
+      Id: ""
+    # Lore of the Key.
+    Lore:
+      - "<gray>A special Key"
+      - "<gray>For a special Crate."
+    # The item the key is.
+    Item: "light_blue_dye"
+    # Makes the key look enchanted.
+    Glowing: true
+  # Settings for the holograms.
+  Hologram:
+    # Toggle on and off the holograms for the crates.
+    Toggle: true
+    # The height of the hologram above the crate.
+    Height: 1.5
+    # The distance the hologram can be seen.
+    Range: 8
+    # How often should the hologram update? -1 is disabled.
+    Update-Interval: -1
+    # The background color of the hologram. It uses hex colors. This only works with CMI/FancyHolograms
+    # Set the color to transparent if you don't want any color.
+    Color: "transparent"
+    # The message that will be displayed above the crate.
+    # Note: MiniMessage or Color Codes being supported is depending on the 'holograms' plugin.
+    Message:
+      - "<bold><aqua>Rare Crate</aqua></bold>"
+  # All the prizes that can be obtained in the Crate.
+  Prizes:
+    "1":
+      # The name of the item to display in the gui.
+      DisplayName: "<gold>BadBones69"
+      # The item to display in the gui.
+      DisplayItem: "player_head"
+      # Prize display preview settings
+      Settings:
+        # The custom model data of the item, -1 is disabled.
+        Custom-Model-Data: -1
+        # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+        # Set this to blank for it to do nothing.
+        Model:
+          # The namespace i.e. nexo
+          Namespace: ""
+          # The id i.e. emerald_helmet
+          Id: ""
+      # The amount to display in the gui.
+      DisplayAmount: 1
+      # The lower the number, the less likely to win it.
+      Weight: 1.0
+      # Tiers are available in Cosmic and Casino crate types.
+      # The Tiers the rewards can be found in.
+      Tiers:
+        - "Basic"
+      # An example of a custom player head.
+      # This can be a player head as well.
+      # https://minecraft-heads.com/
+      Player: "1ee3126ff2c343da525eef2b93272b9fed36273d0ea08c2616b80009948ad57e"
+      # Only uncomment this if using HeadDatabase by Arcaniax
+      # Skull: "7129"
+      Items:
+        - "Item:player_head, Player:1ee3126ff2c343da525eef2b93272b9fed36273d0ea08c2616b80009948ad57e, Name:<gold>BadBones69"
+    "2":
+      # The enchants to be stored on the book.
+      DisplayEnchantments:
+        - "protection:5"
+        - "unbreaking:3"
+      # The item to display in the gui.
+      # The enchanted book will function with the enchants properly in an anvil.
+      DisplayItem: "enchanted_book"
+      # Prize display preview settings
+      Settings:
+        # The custom model data of the item, -1 is disabled.
+        Custom-Model-Data: -1
+        # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+        # Set this to blank for it to do nothing.
+        Model:
+          # The namespace i.e. nexo
+          Namespace: ""
+          # The id i.e. emerald_helmet
+          Id: ""
+      # The amount to display in the gui.
+      DisplayAmount: 3
+      # The lore of the item.
+      DisplayLore:
+        - "<gradient:#8fcfa0:#32a852>A gradient lore!"
+      # The lower the number, the less likely to win it.
+      Weight: 25.0
+      # Tiers are available in Cosmic and Casino crate types.
+      # The Tiers the rewards can be found in.
+      Tiers:
+        - "Rare"
+      # The list of items to win.
+      Items:
+        - "Item:enchanted_book, protection:5, unbreaking:3"
+    "3":
+      # The name of the item to display in the gui.
+      DisplayName: "<bold><green>Fancy Pants</bold>"
+      # The item to display in the gui.
+      DisplayItem: "chainmail_leggings"
+      # Prize display preview settings
+      Settings:
+        # The custom model data of the item, -1 is disabled.
+        Custom-Model-Data: -1
+        # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+        # Set this to blank for it to do nothing.
+        Model:
+          # The namespace i.e. nexo
+          Namespace: ""
+          # The id i.e. emerald_helmet
+          Id: ""
+      # The enchants on the item.
+      DisplayEnchantments:
+        - "protection:2"
+      # Only works on items with durability. This will make the item appear more damaged.
+      # It does not set the durability but subtracts this number from the durability is 100, It subtracts 75.
+      # It cannot be 0.
+      DisplayDamage: 75
+      # https://docs.crazycrew.us/docs/plugins/crazycrates/guides/prizes/items/armor-trim
+      DisplayTrim:
+        # The list of materials to use can be found on the link above
+        Material: "lapis"
+        # The list of patterns to use can be found on the link above
+        Pattern: "sentry"
+      # The amount to display in the gui.
+      DisplayAmount: 1
+      # The lower the number, the less likely to win it.
+      Weight: 40.0
+      # Tiers are available in Cosmic and Casino crate types.
+      # The Tiers the rewards can be found in.
+      Tiers:
+        - "Basic"
+        - "UnCommon"
+      # The lore of the item.
+      DisplayLore:
+        - "<gray>Win a fancy pair of pants."
+        - "<bold><gold>Chance: <red>%chance%</bold>"
+      # The items to win.
+      Items:
+        - "Item:chainmail_leggings, Amount:1, Damage:75, Trim-Pattern:sentry, Trim-Material:lapis, Name:<bold><green>Fancy Pants</bold>, protection:2"
+      # The messages to send.
+      Messages:
+        - "<gray>You just won a <reset>%reward%."
+    "4":
+      # The name of the item to display in the gui.
+      DisplayName: "<bold><blue>Classic Sword</bold>"
+      # The item to display in the gui.
+      DisplayItem: "diamond_sword"
+      # Prize display preview settings
+      Settings:
+        # The custom model data of the item, -1 is disabled.
+        Custom-Model-Data: -1
+        # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+        # Set this to blank for it to do nothing.
+        Model:
+          # The namespace i.e. nexo
+          Namespace: ""
+          # The id i.e. emerald_helmet
+          Id: ""
+      # The enchants on the item.
+      DisplayEnchantments:
+        - "sharpness:1"
+        - "fire_aspect:1"
+      # Only works on items with durability. This will make the item appear more damaged.
+      # It does not set the durability but subtracts this number from the durability is 100, It subtracts 7.
+      # It cannot be 0.
+      DisplayDamage: 7
+      # The amount to display in the gui.
+      DisplayAmount: 1
+      # The lore of the item.
+      DisplayLore:
+        - "<gray>Win a old classic sword."
+        - "<bold><gold>Chance: <red>3.5%</bold>"
+      # The lower the number, the less likely to win it.
+      Weight: 35.0
+      # Tiers are available in Cosmic and Casino crate types.
+      # The Tiers the rewards can be found in.
+      Tiers:
+        - "Basic"
+        - "UnCommon"
+        - "Rare"
+      # The items to win.
+      Items:
+        - "Item:diamond_sword, Amount:1, Damage:7, Name:<bold><blue>Classic Sword</bold>, sharpness:1, fire_aspect:1"
+      # The messages to send.
+      Messages:
+        - "<gray>You just won <reset>%reward%."
+    "5":
+      DisplayName: "<bold><yellow>$3000</bold>"
+      DisplayItem: "sunflower"
+      DisplayAmount: 1
+      Weight: 50.0
+      Commands:
+        - "eco give %player% 3000"
+
+    "6":
+      DisplayName: "<bold><yellow>$5000</bold>"
+      DisplayItem: "sunflower"
+      DisplayAmount: 1
+      Weight: 45.0
+      Commands:
+        - "eco give %player% 5000"
+
+    "7":
+      DisplayName: "<bold><green>Emerald x32</bold>"
+      DisplayItem: "emerald"
+      DisplayAmount: 32
+      Weight: 45.0
+      Items:
+        - "Item:emerald, Amount:32"
+
+    "8":
+      DisplayName: "<bold><aqua>Diamond x8</bold>"
+      DisplayItem: "diamond"
+      DisplayAmount: 8
+      Weight: 40.0
+      Items:
+        - "Item:diamond, Amount:8"
+
+    "9":
+      DisplayName: "<bold><gold>Golden Apple x6</bold>"
+      DisplayItem: "golden_apple"
+      DisplayAmount: 6
+      Weight: 40.0
+      Items:
+        - "Item:golden_apple, Amount:6"
+
+    "10":
+      DisplayName: "<bold><gray>Iron Block x16</bold>"
+      DisplayItem: "iron_block"
+      DisplayAmount: 16
+      Weight: 40.0
+      Items:
+        - "Item:iron_block, Amount:16"
+
+    "11":
+      DisplayName: "<bold><blue>Diamond Helmet</bold>"
+      DisplayItem: "diamond_helmet"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 35.0
+      Items:
+        - "Item:diamond_helmet, protection:3"
+
+    "12":
+      DisplayName: "<bold><blue>Diamond Chestplate</bold>"
+      DisplayItem: "diamond_chestplate"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 30.0
+      Items:
+        - "Item:diamond_chestplate, protection:3"
+
+    "13":
+      DisplayName: "<bold><blue>Diamond Leggings</bold>"
+      DisplayItem: "diamond_leggings"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 35.0
+      Items:
+        - "Item:diamond_leggings, protection:3"
+
+    "14":
+      DisplayName: "<bold><blue>Diamond Boots</bold>"
+      DisplayItem: "diamond_boots"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 35.0
+      Items:
+        - "Item:diamond_boots, protection:3"
+
+    "15":
+      DisplayName: "<bold><red>Diamond Sword</bold>"
+      DisplayItem: "diamond_sword"
+      DisplayEnchantments:
+        - "sharpness:4"
+      Weight: 30.0
+      Items:
+        - "Item:diamond_sword, sharpness:4"
+
+    "16":
+      DisplayName: "<bold><aqua>Diamond Pickaxe</bold>"
+      DisplayItem: "diamond_pickaxe"
+      DisplayEnchantments:
+        - "efficiency:4"
+      Weight: 30.0
+      Items:
+        - "Item:diamond_pickaxe, efficiency:4"
+
+    "17":
+      DisplayName: "<bold><light_purple>Ender Pearl x16</bold>"
+      DisplayItem: "ender_pearl"
+      DisplayAmount: 16
+      Weight: 35.0
+      Items:
+        - "Item:ender_pearl, Amount:16"
+
+    "18":
+      DisplayName: "<bold><green>XP Bottle x64</bold>"
+      DisplayItem: "experience_bottle"
+      DisplayAmount: 64
+      Weight: 35.0
+      Items:
+        - "Item:experience_bottle, Amount:64"
+
+    "19":
+      DisplayName: "<bold><gold>Enchanted Golden Apple</bold>"
+      DisplayItem: "enchanted_golden_apple"
+      Weight: 20.0
+      Items:
+        - "Item:enchanted_golden_apple"
+
+    "20":
+      DisplayName: "<bold><dark_green>$15000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 20.0
+      Commands:
+        - "eco give %player% 15000"
+
+    "21":
+      DisplayName: "<bold><dark_green>$20000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 15.0
+      Commands:
+        - "eco give %player% 20000"
+
+    "22":
+      DisplayName: "<bold><red>Netherite Scrap x4</bold>"
+      DisplayItem: "netherite_scrap"
+      DisplayAmount: 4
+      Weight: 15.0
+      Items:
+        - "Item:netherite_scrap, Amount:4"
+
+    "23":
+      DisplayName: "<bold><yellow>Vote Crate Key</bold>"
+      DisplayItem: "orange_dye"
+      Weight: 25.0
+      Commands:
+        - "cc give physical votecrate 1 %player%"
+
+    "24":
+      DisplayName: "<bold><green>General Crate Key</bold>"
+      DisplayItem: "lime_dye"
+      Weight: 20.0
+      Commands:
+        - "cc give physical generalcrate 1 %player%"
+
+    "25":
+      DisplayName: "<bold><blue>Advanced Crate Key</bold>"
+      DisplayItem: "red_dye"
+      Weight: 5.0
+      Commands:
+        - "cc give physical advancedcrate 1 %player%"
+
+    "26":
+      DisplayName: "<bold><red>Rare Crate Key</bold>"
+      DisplayItem: "light_blue_dye"
+      Weight: 15.0
+      Commands:
+        - "cc give physical rarecrate 1 %player%"
+
+    "27":
+      DisplayName: "<bold><aqua>Diamond Block x4</bold>"
+      DisplayItem: "diamond_block"
+      DisplayAmount: 4
+      Weight: 10.0
+      Items:
+        - "Item:diamond_block, Amount:4"
+
+    "28":
+      DisplayName: "<bold><green>Emerald Block x4</bold>"
+      DisplayItem: "emerald_block"
+      DisplayAmount: 4
+      Weight: 10.0
+      Items:
+        - "Item:emerald_block, Amount:4"
+
+    "29":
+      DisplayName: "<bold><gold>$50000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 5.0
+      Firework: true
+      Commands:
+        - "eco give %player% 50000"

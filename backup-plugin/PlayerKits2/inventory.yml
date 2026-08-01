@@ -1,0 +1,54 @@
+inventories:
+  main_inventory:
+    slots: 54
+    title: '&4&lKits'
+    ? 0;1;2;3;4;5;6;7;8;9;10;12;13;14;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;39;41;44;45;46;47;48;49;50;51;52;53
+    : item:
+        id: BLACK_STAINED_GLASS_PANE
+        name: ' '
+        amount: 1
+    '38':
+      type: 'kit: prime'
+    '42':
+      type: 'kit: origin'
+    '37':
+      type: 'kit: elite'
+    '43':
+      type: 'kit: aspect'
+    '40':
+      type: 'kit: adept'
+    '11':
+      type: 'kit: Starterkit'
+    '15':
+      type: 'kit: food'
+  preview_inventory:
+    slots: 54
+    title: '&4&lKit Preview'
+    '45':
+      item:
+        id: ARROW
+        name: '&7Go Back'
+        amount: 1
+      open_inventory: previous
+  buy_requirements_inventory:
+    slots: 27
+    title: '&4&lBuy Kit Requirements'
+    '13':
+      item:
+        id: BOOK
+        name: '&c&lRequirements'
+        amount: 1
+        lore:
+        - '%kit_requirements_message%'
+    '10':
+      type: buy_no
+      item:
+        id: RED_STAINED_GLASS_PANE
+        name: '&cGo Back'
+        amount: 1
+    '16':
+      type: buy_yes
+      item:
+        id: GREEN_STAINED_GLASS_PANE
+        name: '&aBuy'
+        amount: 1

@@ -1,0 +1,31 @@
+Locations:
+  '6':
+    Crate: EternalCrate
+    World: Lobby
+    X: 69
+    Y: 35
+    Z: 133
+  '7':
+    Crate: GeneralCrate
+    World: Lobby
+    X: 77
+    Y: 35
+    Z: 138
+  '8':
+    Crate: Rarecrate
+    World: Lobby
+    X: 74
+    Y: 35
+    Z: 135
+  '9':
+    Crate: Advancedcrate
+    World: Lobby
+    X: 64
+    Y: 35
+    Z: 135
+  '10':
+    Crate: VoteCrate
+    World: Lobby
+    X: 61
+    Y: 35
+    Z: 138

@@ -1,0 +1,103 @@
+menu_title: '&8✦ &aWarp Menu &8✦'
+open_command:
+  - warps
+  - warp
+
+open_commands:
+  - '[sound] BLOCK_BEACON_ACTIVATE'
+
+size: 27
+
+items:
+
+  # ===== CRATES =====
+  crates:
+    material: CHEST
+    slot: 9
+    display_name: '&6&l✦ CRATES ✦'
+    lore:
+      - ''
+      - '&7Open crate area'
+      - '&eClick to teleport'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] warp crates'
+      - '[close]'
+
+  # ===== SPAWN =====
+  spawn:
+    material: COMPASS
+    slot: 11
+    display_name: '&a&l✦ SPAWN ✦'
+    lore:
+      - ''
+      - '&7Go to main spawn'
+      - '&eClick to teleport'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] warp spawn'
+      - '[close]'
+
+  # ===== RANKS =====
+  ranks:
+    material: head-Notch
+    slot: 13
+    display_name: '&b&l✦ RANKS ✦'
+    lore:
+      - ''
+      - '&7View ranks area'
+      - '&eClick to teleport'
+    left_click_commands:
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[player] warp ranks'
+      - '[close]'
+
+  # ======= AFK =======
+  afk:
+    material: water_bucket
+    slot: 15
+    display_name: '&b&l✦ AFK ✦'
+    lore:
+      - ''
+      - '&7View afk area'
+      - '&eClick to teleport'
+    left_click_commands:
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[player] warp afk'
+      - '[close]'
+
+  # ===== AUCTION HOUSE =====
+  auctionhouse:
+    material: GOLD_INGOT
+    slot: 17
+    display_name: '&e&l✦ AUCTION HOUSE ✦'
+    lore:
+      - ''
+      - '&7Open auction house area'
+      - '&eClick to teleport'
+    left_click_commands:
+      - '[sound] ENTITY_VILLAGER_TRADE'
+      - '[player] warp ah'
+      - '[close]'
+
+  # ===== DECORATION =====
+  glass1:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+      - 0
+      - 8
+      - 18
+      - 26
+    display_name: ' '
+
+  glass2:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+      - 1-4
+      - 5-7
+      - 10
+      - 12
+      - 14
+      - 16
+      - 19-25
+    display_name: ' '

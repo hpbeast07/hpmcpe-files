@@ -1,0 +1,175 @@
+# AXTpa Configuration
+# Advanced TPA Plugin with multi-server support
+
+# Update checker configuration
+update-checker:
+  enabled: true # Enable automatic update checking
+
+# Database configuration
+database:
+  type: "SQLITE" # SQLITE (default, lightweight), H2, MYSQL
+  # Note: H2 and MySQL drivers will be downloaded automatically on first use
+  # SQLite is included by default for smaller plugin size
+  # Only if type is MYSQL
+  host: "localhost"
+  port: 3306
+  database: "axtpa"
+  username: "root"
+  password: ""
+  pool-size: 3 # Recommended: 3-5 for MySQL (to avoid connection limit issues), 5-10 for H2/SQLite
+  connection-timeout: 30000 # Timeout in milliseconds for getting a connection from the pool
+
+# TPA configuration
+tpa:
+  timeout: 60 # Time in seconds before the request expires
+  cooldown: 30 # Cooldown between requests (seconds)
+  combat-timeout: 15 # Time after combat to be able to use TPA (seconds)
+  max-distance: 10 # Maximum distance to detect if in void (blocks)
+  teleport-delay: 5 # Wait time before teleporting (seconds) - cancels if player moves
+  chat-buttons: true # Enable clickable buttons in request message (compatible with Java and Bedrock)
+  
+  # Countdown display
+  countdown-display: "both" # none, title, actionbar, both
+  countdown-title: "&e&l{time}" # Main title (number only)
+  countdown-subtitle: "&7To &e{destination} &7| {info}" # Subtitle (can use {destination} and {info})
+  countdown-actionbar: "&eTeleporting to &6{destination} &ein &6{time} &eseconds... &7| {info}" # ActionBar message (can use {destination} and {info})
+  # NOTE: If you use "title", "actionbar" or "both", NO chat message will be shown to avoid duplication
+  # Available placeholders: {time}, {destination}, {info}
+  
+  # Trap detection
+  check-flight: true # Check if player is flying
+  check-void: true # Check if player is in void
+  check-combat: true # Check if player is in combat
+  
+  # Blocked worlds
+  blocked-worlds:
+    - "pvp_arena"
+    - "combat_zone"
+  
+  # Sounds
+  sounds:
+    request-sent: "ENTITY_PLAYER_LEVELUP"
+    request-received: "BLOCK_NOTE_BLOCK_PLING"
+    request-accepted: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    request-denied: "ENTITY_VILLAGER_NO"
+    request-expired: "BLOCK_ANVIL_BREAK"
+    teleport: "ENTITY_ENDERMAN_TELEPORT"
+
+# Multi-server messaging configuration
+messaging:
+  enabled: true # Enable TPA between servers
+  channel: "axtpa:main" # Messaging channel (not used currently, using BungeeCord standard channel)
+  server-name: "local" # Name of this server (will auto-detect from BungeeCord/Velocity if available)
+  # Note: For BungeeCord - Works automatically, just install plugin on all backend servers
+  # Note: For Velocity - Works automatically, install plugin on backend servers only (NOT on proxy)
+  #       Velocity handles plugin channels automatically, no additional configuration needed
+  
+# GUI configuration
+gui:
+  # Enable/disable GUI for each TPA type
+  enabled-tpa: true # Show GUI in normal TPA (after target accepts)
+  enabled-tpahere: true # Show GUI in TPAHere (when target receives the request)
+  
+  # GUI customization
+  title: "&6&lTPA Request"
+  
+  # Button materials (examples: GREEN_CONCRETE, LIME_WOOL, EMERALD_BLOCK)
+  accept-button-material: "GREEN_CONCRETE"
+  accept-button: "&a&l✓ Accept"
+  accept-button-lore: [] # Additional lore for accept button (empty list = no lore)
+  
+  deny-button-material: "RED_CONCRETE"
+  deny-button: "&c&l✗ Deny"
+  deny-button-lore: [] # Additional lore for deny button (empty list = no lore)
+  
+  # Filler material (examples: GRAY_STAINED_GLASS_PANE, BLACK_STAINED_GLASS_PANE, AIR)
+  filler-material: "GRAY_STAINED_GLASS_PANE"
+  filler-name: " " # Filler item name (usually blank space)
+  
+  # Destination player information
+  info-format:
+    - "&7&m-------------------"
+    - "&ePlayer: &f{player}"
+    - "&eServer: &f{server}"
+    - "&eFlight status: &f{flight}"
+    - "&eIn void: &f{void}"
+    - "&eWorld: &f{world}"
+    - "&eTime remaining: &f{time}"
+    - "&7&m-------------------"
+  
+  # Player head customization
+  player-head-name: "&e{player}" # Head item name
+  player-head-lore-position: 13 # Slot where head is placed (0-26)
+
+# Messages
+messages:
+  prefix: "&8[&6AxTpa&8] &r"
+  no-permission: "&cYou don't have permission to use this command."
+  player-not-found: "&cPlayer not found."
+  # Command usage messages
+  command-usage-tpa: "&cUsage: /tpa <player>"
+  command-usage-tpahere: "&cUsage: /tpahere <player>"
+  command-usage-tpablock: "&cUsage: /tpablock <player>"
+  command-usage-tpaunblock: "&cUsage: /tpaunblock <player>"
+  # Console/player only messages
+  console-only: "&cThis command can only be used by players."
+  cannot-target-self: "&cYou cannot send a TPA request to yourself."
+  cannot-block-self: "&cYou cannot block yourself."
+  player-offline: "&cPlayer {player} is not online."
+  request-sent: "&aYou have sent a TPA request to &e{player}&a."
+  request-here-sent: "&aYou have requested &e{player} &ato come to your location."
+  request-received: "&aYou have received a TPA request from &e{player}&a."
+  request-here-received: "&e{player} &awants to bring you to their location. &7(Use /tpaccept to see details)"
+  request-accepted: "&a{player} has accepted your TPA request. &7Check the menu to see destination details."
+  request-here-accepted: "&a{player} has accepted your TPAHere request. &7Check the menu to see destination details."
+  request-denied: "&c{player} has denied your TPA request."
+  request-expired: "&cYour TPA request to {player} has expired."
+  request-cancelled: "&aYou have cancelled your TPA request to {player}."
+  no-request: "&cYou don't have any pending request from {player}."
+  already-sent: "&cYou already have a pending request to {player}."
+  on-cooldown: "&cYou must wait {time} seconds before sending another request."
+  in-combat: "&cYou cannot use TPA while in combat."
+  target-in-combat: "&c{player} is in combat and cannot receive TPA requests."
+  toggle-enabled: "&aYou have enabled TPA requests."
+  toggle-disabled: "&cYou have disabled TPA requests."
+  target-toggle-disabled: "&c{player} has TPA requests disabled."
+  auto-accept-enabled: "&aYou have enabled auto-accept for TPA. All requests will be accepted automatically."
+  auto-accept-disabled: "&cYou have disabled auto-accept for TPA."
+  request-accepted-auto: "&aYou have automatically accepted the TPA request from &e{player}&a."
+  teleport-success: "&aTeleport successful."
+  teleport-failed: "&cTeleport failed."
+  teleport-cancelled: "&cTeleport cancelled because you moved."
+  teleport-countdown: "&eTeleporting to &6{destination} &ein &6{time} &eseconds... &7(Don't move) &7| {info}"
+  # Destination information during countdown
+  countdown-info:
+    flying: "&cFlying"
+    void: "&c⚠ Void"
+    world: "&7World: &f{world}"
+    safe: "&a✓ Safe"
+  blocked-world: "&cYou cannot use TPA in this world."
+  list-empty: "&cYou don't have any pending TPA requests."
+  list-header: "&6&lPending TPA requests:"
+  list-item: "&7- &e{player} &7({time} seconds remaining)"
+  player-blocked: "&cYou cannot send TPA to {player} because they have blocked you."
+  player-blocked-success: "&aYou have blocked {player}. They will no longer be able to send you TPA requests."
+  player-unblocked-success: "&aYou have unblocked {player}. They can now send you TPA requests."
+  already-blocked: "&cYou have already blocked {player}."
+  player-not-blocked: "&c{player} is not in your blocked list."
+  no-blocked-players: "&cYou haven't blocked any players."
+  blocked-players-header: "&6&lBlocked players:"
+  blocked-player-item: "&7- &e{player}"
+  unknown-player: "Unknown ({uuid})"
+  reload-success: "&aConfiguration reloaded successfully!"
+  reload-error: "&cError reloading configuration. Check console for details."
+  # Chat buttons (only used if chat-buttons is enabled)
+  chat-buttons:
+    # Complete message when receiving a request (if empty, uses request-received + buttons)
+    message: "&aYou have received a TPA request from &e{player}&a."
+    # Accept button text
+    accept: " &a[✓ Accept]"
+    # Deny button text
+    deny: " &c[✗ Deny]"
+    # Tooltip when hovering over accept button
+    accept-hover: "&aClick to accept the TPA request"
+    # Tooltip when hovering over deny button
+    deny-hover: "&cClick to deny the TPA request"

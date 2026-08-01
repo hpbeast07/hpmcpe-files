@@ -1,0 +1,63 @@
+inventory:
+  enabled: true
+  syntax: "[inventory]"
+  text: "<dark_gray>[<#34ebd8>ɪɴᴠᴇɴᴛᴏʀʏ ᴏꜰ <player><dark_gray>]"
+  hover: "<#34ebd8>ᴄʟɪᴄᴋ ᴛᴏ ꜱᴇᴇ <player>'ꜱ ɪɴᴠᴇɴᴛᴏʀʏ!"
+  gui-title: "<dark_gray>ɪɴᴠᴇɴᴛᴏʀʏ ᴏꜰ <player>"
+
+item:
+  enabled: true
+  syntax: "[item]"
+  variable: "<#34ebd8><amount>x " # <variable> only displays if the amount > 1
+  text: "<dark_gray>[<variable><#34ebd8><item><dark_gray>]" # <amount> placeholder can also be used
+
+# This is a special case, item replacement will not work fully for shulkers.
+shulker:
+  enabled: true
+  syntax: "[shulker]"
+  text: "<dark_gray>[<#34ebd8>ꜱʜᴜʟᴋᴇʀ ᴏꜰ <player><dark_gray>]"
+  hover: "<#34ebd8>ᴄʟɪᴄᴋ ᴛᴏ ꜱᴇᴇ <player>'s ꜱʜᴜʟᴋᴇʀ!"
+  gui-title: "<dark_gray>ꜱʜᴜʟᴋᴇʀ ᴏꜰ <player>"
+
+enderchest:
+  enabled: true
+  syntax: "[enderchest]"
+  text: "<dark_gray>[<#34ebd8>ᴇɴᴅᴇʀᴄʜᴇꜱᴛ ᴏꜰ <player><dark_gray>]"
+  hover: "<#34ebd8>ᴄʟɪᴄᴋ ᴛᴏ ꜱᴇᴇ <player>'ꜱ ᴇɴᴅᴇʀᴄʜᴇꜱᴛ!"
+  gui-title: "<dark_gray>ᴇɴᴅᴇʀᴄʜᴇꜱᴛ ᴏꜰ <player>"
+
+mention:
+  enabled: true
+  text: "<#34ebd8>@<player>" # replacement
+
+  sound: "block.note_block.pling" # keep it empty to disable sound
+  actionbar: "<#34ebd8><player> <white>ᴍᴇɴᴛɪᴏɴᴇᴅ ʏᴏᴜ ɪɴ ᴄʜᴀᴛ!" # keep it empty to disable actionbar
+  message: "<prefix> <#34ebd8><player> <white>ᴍᴇɴᴛɪᴏɴᴇᴅ ʏᴏᴜ ɪɴ ᴄʜᴀᴛ!" # keep it empty to disable message
+
+  toggle-enabled: "<prefix> <white>ᴍᴇɴᴛɪᴏɴꜱ ᴀʀᴇ ɴᴏᴡ ᴇɴᴀʙʟᴇᴅ."
+  toggle-disabled: "<prefix> <white>ᴍᴇɴᴛɪᴏɴꜱ ᴀʀᴇ ɴᴏᴡ ᴅɪꜱᴀʙʟᴇᴅ."
+
+  title:
+    enabled: true
+    title: "<#34ebd8><bold>ᴍᴇɴᴛɪᴏɴ"
+    subtitle: "<#34ebd8><player> <white>ᴍᴇɴᴛɪᴏɴᴇᴅ ʏᴏᴜ ɪɴ ᴄʜᴀᴛ!"
+
+placeholder:
+  enabled: true
+  # Does not support PlaceholderAPI
+  # Only supports MiniMessage
+  # We cache the components for better performance
+  # That's why we use separate setting for per-player
+  # Placeholders are cached, per-player placeholders are not and created on the fly
+  # This is a micro optimization to avoid creating the same component multiple times
+  placeholders:
+    ":)": "ツ"
+    ":(": "☹"
+    "<3": "♥"
+    "[i]": "[item]"
+    "[ec]": "[enderchest]"
+    "[inv]": "[inventory]"
+
+  # Supports MiniMessage and PlaceholderAPI
+  per-player:
+    "[playtime]": "<dark_gray>[<#34ebd8><papi:player_name>'ꜱ ᴘʟᴀʏᴛɪᴍᴇ: <papi:statistic_time_played><dark_gray>]"

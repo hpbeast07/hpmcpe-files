@@ -1,0 +1,409 @@
+Crate:
+  # https://docs.crazycrew.us/docs/plugins/crazycrates/misc/crate-types
+
+  # Make sure to check out the wiki for anything not explained here.
+  # https://docs.crazycrew.us/docs/category/crazycrates
+
+  # See CosmicCrate.yml or CasinoCrate.yml to see how the Cosmic/Casino CrateType works.
+  CrateType: EternalCrate
+  # Starting amount of keys when the player 1st joins.
+  StartingKeys: 0
+  # The amount of keys required to use the crate.
+  RequiredKeys: 1
+  # Max amount of crates that can be opened at once using /crates mass-open
+  Max-Mass-Open: 1
+  # If the crate shows in the /crates.
+  # If the type is QuickCrate/CrateOnTheGo/FireCracker, They will not work as they require a Physical Crate.
+  InGUI: true
+  # Slot the item is in the GUI.
+  Slot: 31
+  # Enables/Disables the Broadcasts message when they open a crate.
+  OpeningBroadCast: true
+  # Message that is broadcast when opening the crate.
+  BroadCast: "%prefix%<bold><gold>%player%</bold><reset> <gray>is opening a <bold><black>Eternal Crate</black></bold>"
+  # This section is related to commands opening when a crate is opened.
+  opening-command:
+    # If the commands should be sent or not.
+    toggle: false
+    # The commands to run when the crate opens.
+    # Supports all placeholderapi placeholders
+    # Supports %prefix which returns our prefix, %player% which uses the player name
+    commands:
+      - "put your command here."
+  sound:
+    # The sound options when the animation is cycling.
+    cycle-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "block.note_block.xylophone"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+    # The sound options when an item is clicked.
+    click-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "ui.button.click"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+    # The sound options when a crate ends.
+    stop-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "entity.player.levelup"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+  # Only used for quadcrates
+  particles:
+    # Only used for "dust" particle
+    color: "235,64,52"
+    # https://minecraft.wiki/w/Particles_(Java_Edition)
+    type: "crimson_spore"
+  # A default message if the prize doesn't have any Messages
+  # i.e. Messages: [] or the value isn't there.
+  Prize-Message:
+    - "<gray>You have won <red>%reward% <gray>from <red>%crate%."
+  # A list of commands to run by default on every prize.
+  # If you do not want these commands to run, set this to []
+  Prize-Commands: []
+  # Global Settings
+  Settings:
+    # Broadcast a message to the server
+    Broadcast:
+      # If the messages should be sent.
+      Toggle: true
+      # The messages to broadcast.
+      Messages:
+        - "<red>%player% won the prize <yellow>%reward%."
+      # If the player has this permission, they don't get the broadcast.
+      Permission: ""
+  # Item the crate is in the GUI
+  Item: "black_shulker_box"
+  # The custom model data of the item, -1 is disabled.
+  Custom-Model-Data: -1
+  # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+  # Set this to blank for it to do nothing.
+  Model:
+    # The namespace i.e. nexo
+    Namespace: ""
+    # The id i.e. emerald_helmet
+    Id: ""
+  # If the crate in the main /crates is glowing or not.
+  Glowing: true
+  # Name of the item in the GUI.
+  Name: "<bold><black>Eternal Crate</black></bold>"
+  # The lore of the item in the GUI.
+  Lore:
+    - "<gray>This crate contains strange objects."
+    - "<gray>You have <gold>%keys% keys <gray>to open this crate with."
+    - "<gray>You have opened this crate: <gold>%crate_opened% times"
+    - "<gray>(<yellow>!<gray>) Right click to view rewards."
+  Preview:
+    # The name of the inventory for the preview menu.
+    Name: "<bold><black>Eternal Crate preview</black></bold>"
+    # Turn on and off the preview for this crate.
+    Toggle: true
+    # How many rows should the preview be? You can use 1-6.
+    Rows: 6
+    # Settings related to the glass in the preview.
+    Glass:
+      # Turn the glass border in the preview on and off.
+      Toggle: true
+      # The name of the border item.
+      Name: " "
+      # The item that shows in the border. Can be glass or any other item.
+      Item: "gray_stained_glass_pane"
+      # The custom model data of the item, -1 is disabled.
+      Custom-Model-Data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      Model:
+        # The namespace i.e. nexo
+        Namespace: ""
+        # The id i.e. emerald_helmet
+        Id: ""
+  # This section is related to .nbt files.
+  structure:
+    # If it should randomly use an .nbt file.
+    random: true
+    # The file to use inside schematic's folder.
+    file: "classic.nbt"
+  PhysicalKey:
+    # Name of the Key.
+    Name: "<bold><black>Eternal Crate</black></bold>"
+    # Lore of the Key.
+    Lore:
+      - "<gray>A special Key"
+      - "<gray>For a special Crate."
+    # The item the key is.
+    Item: "black_dye"
+    # The custom model data of the item, -1 is disabled.
+    Custom-Model-Data: -1
+    # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+    # Set this to blank for it to do nothing.
+    Model:
+      # The namespace i.e. nexo
+      Namespace: ""
+      # The id i.e. emerald_helmet
+      Id: ""
+    # Makes the key look enchanted.
+    Glowing: true
+  # Settings for the holograms.
+  Hologram:
+    # Toggle on and off the holograms for the crates.
+    Toggle: true
+    # The height of the hologram above the crate.
+    Height: 1.5
+    # The distance the hologram can be seen.
+    Range: 8
+    # How often should the hologram update? -1 is disabled.
+    Update-Interval: -1
+    # The background color of the hologram. It uses hex colors. This only works with CMI/FancyHolograms
+    # Set the color to transparent if you don't want any color.
+    Color: "transparent"
+    # The message that will be displayed above the crate.
+    # Note: MiniMessage or Color Codes being supported is depending on the 'holograms' plugin.
+    Message:
+      - "<bold><black>Eternal Crate</black></bold>"
+  Prizes:
+    "1":
+      DisplayName: "<bold><dark_red>God Netherite Helmet</bold>"
+      DisplayItem: "netherite_helmet"
+      DisplayEnchantments:
+      - "protection:5"
+      - "unbreaking:4"
+      - "mending:1"
+      - "respiration:4"
+      Weight: 30
+      Items:
+      - "Item:netherite_helmet, protection:5, unbreaking:4, mending:1, respiration:4"
+
+    "2":
+      DisplayName: "<bold><dark_red>God Netherite Chestplate</bold>"
+      DisplayItem: "netherite_chestplate"
+      DisplayEnchantments:
+      - "protection:5"
+      - "unbreaking:4"
+      - "mending:1"
+      Weight: 30
+      Items:
+      - "Item:netherite_chestplate, protection:5, unbreaking:4, mending:1"
+
+    "3":
+      DisplayName: "<bold><dark_red>God Netherite Leggings</bold>"
+      DisplayItem: "netherite_leggings"
+      DisplayEnchantments:
+      - "protection:5"
+      - "unbreaking:4"
+      - "mending:1"
+      Weight: 30
+      Items:
+      - "Item:netherite_leggings, protection:5, unbreaking:4, mending:1"
+
+    "4":
+      DisplayName: "<bold><dark_red>God Netherite Boots</bold>"
+      DisplayItem: "netherite_boots"
+      DisplayEnchantments:
+      - "protection:5"
+      - "unbreaking:4"
+      - "mending:1"
+      - "feather_falling:5"
+      Weight: 30
+      Items:
+      - "Item:netherite_boots, protection:5, unbreaking:4, mending:1, feather_falling:5"
+
+    "5":
+      DisplayName: "<bold><red>God Netherite Sword</bold>"
+      DisplayItem: "netherite_sword"
+      DisplayEnchantments:
+      - "sharpness:6"
+      - "looting:4"
+      - "unbreaking:4"
+      - "mending:1"
+      Weight: 25
+      Items:
+      - "Item:netherite_sword, sharpness:6, looting:4, unbreaking:4, mending:1"
+
+    "6":
+      DisplayName: "<bold><aqua>God Netherite Pickaxe</bold>"
+      DisplayItem: "netherite_pickaxe"
+      DisplayEnchantments:
+      - "efficiency:6"
+      - "fortune:3"
+      - "unbreaking:4"
+      - "mending:1"
+      Weight: 25
+      Items:
+      - "Item:netherite_pickaxe, efficiency:6, fortune:3, unbreaking:4, mending:1"
+
+    "7":
+      DisplayName: "<bold><gold>God Netherite Axe</bold>"
+      DisplayItem: "netherite_axe"
+      DisplayEnchantments:
+      - "efficiency:6"
+      - "sharpness:5"
+      - "unbreaking:4"
+      - "mending:1"
+      Weight: 25
+      Items:
+      - "Item:netherite_axe, efficiency:6, sharpness:5, unbreaking:4, mending:1"
+
+    "8":
+      DisplayName: "<bold><yellow>God Netherite Shovel</bold>"
+      DisplayItem: "netherite_shovel"
+      DisplayEnchantments:
+      - "efficiency:6"
+      - "unbreaking:3"
+      - "mending:1"
+      Weight: 25
+      Items:
+      - "Item:netherite_shovel, efficiency:6, unbreaking:3, mending:1"
+
+    "9":
+      DisplayName: "<bold><yellow>God Netherite Hoe</bold>"
+      DisplayItem: "netherite_hoe"
+      DisplayEnchantments:
+      - "efficiency:5"
+      - "unbreaking:3"
+      - "mending:1"
+      - "fortune:4"
+      Weight: 25
+      Items:
+      - "Item:netherite_hoe, efficiency:5, unbreaking:3, mending:1, fortune:4"
+
+    "10":
+      DisplayName: "<bold><dark_aqua>God Trident</bold>"
+      DisplayItem: "trident"
+      DisplayEnchantments:
+      - "loyalty:3"
+      - "impaling:5"
+      - "unbreaking:3"
+      - "mending:1"
+      Weight: 20
+      Items:
+      - "Item:trident, loyalty:3, impaling:5, unbreaking:3, mending:1"
+
+    "11":
+      DisplayName: "<bold><dark_red>Mace</bold>"
+      DisplayItem: "mace"
+      Weight: 18
+      Items:
+      - "Item:mace"
+
+    "12":
+      DisplayName: "<bold><light_purple>God Elytra</bold>"
+      DisplayItem: "elytra"
+      DisplayEnchantments:
+      - "unbreaking:4"
+      - "mending:1"
+      Weight: 20
+      Items:
+      - "Item:elytra, unbreaking:4, mending:1"
+
+    "13":
+      DisplayName: "<bold><gold>Enchanted Golden Apple x5</bold>"
+      DisplayItem: "enchanted_golden_apple"
+      DisplayAmount: 5
+      Weight: 20
+      Items:
+      - "Item:enchanted_golden_apple, Amount:5"
+
+    "14":
+      DisplayName: "<bold><green>$2000000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 15
+      Commands:
+      - "eco give %player% 2000000"
+
+    "15":
+      DisplayName: "<bold><green>$3000000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 12
+      Commands:
+      - "eco give %player% 3000000"
+
+    "16":
+      DisplayName: "<bold><green>$4000000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 10
+      Commands:
+      - "eco give %player% 4000000"
+
+    "17":
+      DisplayName: "<bold><green>$5000000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 8
+      Firework: true
+      Commands:
+      - "eco give %player% 5000000"
+
+    "18":
+      DisplayName: "<bold><aqua>Diamond Block x64</bold>"
+      DisplayItem: "diamond_block"
+      DisplayAmount: 64
+      Weight: 20
+      Items:
+        - "Item:diamond_block, Amount:64"
+
+    "19":
+      DisplayName: "<bold><green>Emerald Block x64</bold>"
+      DisplayItem: "emerald_block"
+      DisplayAmount: 64
+      Weight: 20
+      Items:
+        - "Item:emerald_block, Amount:64"
+
+    "20":
+      DisplayName: "<bold><red>Netherite Scrap x16</bold>"
+      DisplayItem: "netherite_scrap"
+      DisplayAmount: 16
+      Weight: 20
+      Items:
+        - "Item:netherite_scrap, Amount:16"
+
+    "21":
+      DisplayName: "<bold><gold>Beacon</bold>"
+      DisplayItem: "beacon"
+      Weight: 30
+      Items:
+        - "Item:beacon"
+
+    "22":
+      DisplayName: "<bold><gold>Nether Star</bold>"
+      DisplayItem: "nether_star"
+      Weight: 30
+      Items:
+        - "Item:nether_star"
+
+    "23":
+      DisplayName: "<bold><red>Rare Crate Key x3</bold>"
+      DisplayItem: "light_blue_dye"
+      Weight: 12
+      Commands:
+        - "cc give physical rarecrate 3 %player%"
+
+    "24":
+      DisplayName: "<bold><blue>Advanced Crate Key x2</bold>"
+      DisplayItem: "red_dye"
+      Weight: 12
+      Commands:
+        - "cc give physical advancedcrate 2 %player%"
+
+    "25":
+      DisplayName: "<bold><dark_red>JACKPOT $10000000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 3
+      Firework: true
+      Commands:
+        - "eco give %player% 10000000"

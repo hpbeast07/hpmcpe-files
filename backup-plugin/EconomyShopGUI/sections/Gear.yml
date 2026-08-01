@@ -1,0 +1,7 @@
+enable: true
+item:
+  material: DIAMOND_CHESTPLATE
+  displayname: '&1&lGear'
+  name: '&1&lGear'
+slot: 23
+

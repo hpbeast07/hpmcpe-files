@@ -1,0 +1,119 @@
+cooldown: 3600
+one_time: false
+auto_armor: false
+permission_required: false
+clear_inventory: false
+save_original_items: false
+allow_placeholders_on_original_items: false
+display:
+  default:
+    id: BROWN_SHULKER_BOX
+    name: '&x&9&6&4&b&0&0Starter Kit'
+    amount: 1
+  no_permission:
+    id: BARRIER
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&cYou don''t have permissions to claim'
+    - '&cthis kit.'
+  cooldown:
+    id: STONE_SWORD
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&cYou need to wait &7%time%'
+    - '&cto claim this kit again.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+items:
+  '1':
+    id: STONE_SWORD
+    amount: 1
+    preview_slot: 0
+  '2':
+    id: STONE_PICKAXE
+    amount: 1
+    preview_slot: 1
+  '3':
+    id: STONE_AXE
+    amount: 1
+    preview_slot: 2
+  '4':
+    id: STONE_HOE
+    amount: 1
+    preview_slot: 3
+  '5':
+    id: STONE_SHOVEL
+    amount: 1
+    preview_slot: 4
+  '6':
+    id: SHIELD
+    amount: 1
+    preview_slot: 5
+  '7':
+    id: STICK
+    name: '&x&f&f&5&5&0&0&lsᴇʟʟᴡᴀɴᴅ &7(100%)'
+    amount: 1
+    lore:
+    - ''
+    - '&x&f&f&5&5&0&0ɪɴғᴏ'
+    - ' &8❙ &fMultiplier: &x&f&f&5&5&0&01.0x'
+    - ' &8❙ &fUses: &x&f&f&5&5&0&0100/100'
+    - ''
+    - '&x&f&f&5&5&0&0sᴛᴀᴛs'
+    - ' &8❙ &fSold items: &x&f&f&5&5&0&00'
+    - ' &8❙ &fMoney made: &x&f&f&5&5&0&00$'
+    - ''
+    - '&x&f&f&5&5&0&0&l> &x&f&f&5&5&0&0Left Click &8- &x&f&f&5&5&0&0Inspect'
+    - '&x&f&f&5&5&0&0&l> &x&f&f&5&5&0&0Right Click &8- &x&f&f&5&5&0&0Sell'
+    preview_slot: 6
+  '8':
+    id: WATER_BUCKET
+    amount: 1
+    preview_slot: 7
+  '9':
+    id: GOLDEN_SHOVEL
+    amount: 1
+    preview_slot: 8
+  '10':
+    id: CHAINMAIL_HELMET
+    amount: 1
+    preview_slot: 9
+  '11':
+    id: CHAINMAIL_CHESTPLATE
+    amount: 1
+    preview_slot: 10
+  '12':
+    id: CHAINMAIL_LEGGINGS
+    amount: 1
+    preview_slot: 11
+  '13':
+    id: CHAINMAIL_BOOTS
+    amount: 1
+    preview_slot: 12
+  '14':
+    id: WRITTEN_BOOK
+    amount: 1
+    book_data:
+      author: BigScary
+      title: How to Claim Land
+      pages:
+      - '{"extra":[{"text":"Click: "},{"bold":false,"italic":false,"underlined":true,"strikethrough":false,"obfuscated":false,"color":"dark_aqua","clickEvent":{"action":"open_url","value":"http://bit.ly/mcgpuser"},"text":"bit.ly/mcgpuser"},{"italic":false,"underlined":false,"text":"\n\nClaim
+        land to protect your stuff!  Click the link above to learn land claims in
+        3 minutes or less.  :)\n\nOur claim tools are golden shovel and stick."}],"text":""}'
+      - '{"extra":[{"text":"Useful Commands:\n\n/Trust /UnTrust /TrustList\n/ClaimsList\n/AbandonClaim\n\n/Claim
+        /ExtendClaim\n/IgnorePlayer\n\n/SubdivideClaims\n/AccessTrust\n/ContainerTrust\n/PermissionTrust"}],"text":""}'
+      generation: ORIGINAL
+    preview_slot: 13
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

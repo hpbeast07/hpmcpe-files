@@ -1,0 +1,181 @@
+okdebug: false
+
+# Main leveling curve
+xp-formula: "level * 100"
+
+# The maximum level that can be reached
+# If you want to disable the maximum level, set it to -1
+max-level: 30
+
+language: en
+
+# This only affects placeholder generation, like %aurora_lb_levels_name_10% and %aurora_lb_levels_fvalue_10%
+leaderboard-cache-size: 10
+
+# These can be used in the rewards and in menu templates
+# Can be any name you want
+# You can reference it like {name} in rewards, menus, messages, etc. (eg: {money} for this example)
+# If you want a whole number, you can use it like this {name_int} (eg: {money_int})
+# If you want a formatted number, you can use it like this {name_formatted} (useful for displays)
+# These numbers are automatically formatted in menus and messages with the base Aurora plugin number format settings
+# Result must be a number, therefore boolean operators are not allowed
+formula-placeholders:
+  money: "1000 + 1000 * (level - 1) * 20 / 100"
+
+# Always keep at least one alias for each command
+command-aliases:
+  level: ["level", "levels", "lvl"]
+  milestones: ["milestones", "milestone"]
+  setraw: ["setraw"]
+  set: ["set"]
+  addxp: ["addxp"]
+
+# Read wiki or try it out before changing this
+display-components:
+  rewards:
+    title: "  &7Rewards:&r"
+    line: "    {reward}"
+
+level-up-message:
+  enabled: true
+  open-menu-when-clicked: false
+  message:
+    - "&3&m----------------------------------------&r"
+    - ' '
+    - "  &f&lYou levelled up &8[ &r&7{prev_level} -> &6&l{level} &8]&r"
+    - ' '
+    - "component:rewards"
+    - ' '
+    - "&3&m----------------------------------------"
+
+level-up-title:
+  enabled: true
+  title: "&6Level up!"
+  subtitle: "&7You are now level &6{level}"
+
+xp-gain-action-bar:
+  enabled: true
+  message: "&fYou gained &6{amount} &fplayer level XP"
+
+level-up-sound:
+  enabled: true
+  sound: "entity.player.levelup"
+  volume: 1
+  pitch: 1
+
+# You can create as many matchers as you want with different names, intervals, priorities and rewards
+level-matchers:
+  # To reset rewards for level 0 which isn't an actual level
+level-matchers:
+
+  level-zero:
+    interval: 1
+    priority: 10
+    stop: 0
+    rewards: {}
+
+  default:
+    interval: 1
+    priority: 0
+    rewards:
+      money:
+        type: command
+        command: "[console] eco give {player} 2000"
+        display: "&8+&a$2000"
+
+      orbs:
+        type: command
+        command: "[console] playerpoints:orbs give {player} 2"
+        display: "&8+&d2 Orbs"
+
+  every5:
+    interval: 5
+    priority: 1
+    rewards:
+      money_bonus:
+        type: command
+        command: "[console] eco give {player} 5000"
+        display: "&8+&a$5000"
+
+      crate:
+        type: command
+        command: "[console] cc give p rarecrate 2 {player}"
+        display: "&8+&62 Rare Key"
+
+  every10:
+    interval: 10
+    priority: 2
+    rewards:
+      orbs_bonus:
+        type: command
+        command: "[console] playerpoints:orbs give {player} 5"
+        display: "&8+&d5 Orbs"
+
+      items:
+        type: command
+        command: "[console] give {player} diamond 10"
+        display: "&8+&b10 Diamonds"
+
+# Key must be the level number
+# You can add custom rewards to certain levels
+# This will be the highest priority
+custom-levels:
+
+  custom-levels:
+
+  level10:
+    level: 10
+    rewards:
+      reward:
+        type: command
+        command: "[console] eco give {player} 10000"
+        display: "&8+&a$10000"
+
+  level20:
+    level: 20
+    rewards:
+      reward1:
+        type: command
+        command: "[console] playerpoints:orbs give {player} 20"
+        display: "&8+&d20 Orbs"
+
+      reward2:
+        type: command
+        command: "[console] cc give p advancedcrate 2 {player}"
+        display: "&8+&e2 Advanced Keys"
+
+  level30:
+    level: 30
+    rewards:
+      reward1:
+        type: command
+        command: "[console] eco give {player} 30000"
+        display: "&8+&a$30000"
+
+      reward2:
+        type: command
+        command: "[console] give {player} netherite_ingot 4"
+        display: "&8+&84 Netherite Ingot"
+
+      kingpin_tag:
+        type: command
+        command: "[console] lp user {player} parent add kingpin"
+        display: "&8+&6Kingpin Tag 👑"
+
+#      my-money-reward:
+#        type: money
+#        formula: "{money} * 2"
+#        display: "&8+&a{value_formatted}$"
+#      stat-reward:
+#        type: auraskills_stat
+#        stat: strength
+#        amount: 3
+#        display: "&8+&43 {symbol} {stat}"
+
+icon-generator:
+  0: "%any_placeholder_here%"
+  1: "%nexo_number1%"
+  2: "any character, text here"
+  50: "same"
+
+config-version: 6

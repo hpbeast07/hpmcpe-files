@@ -1,0 +1,33 @@
+messages:
+  prefix: "<#34ebd8>ʜᴘᴍᴄᴘᴇ <gray>|"
+
+  invalid-command: "<prefix> <red>ɪɴᴠᴀʟɪᴅ ᴄᴏᴍᴍᴀɴᴅ."
+  no-permission: "<prefix> <red>ʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ."
+
+  message-cancelled-operator: "<dark_red>[X] <dark_gray>[<#34ebd8><flag><dark_gray>] <gray><player>: <message>"
+
+  reloaded: "<prefix> <white>ʀᴇʟᴏᴀᴅᴇᴅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ."
+
+  inventory-load-failed: "<prefix> <red>ꜰᴀɪʟᴇᴅ ᴛᴏ ʟᴏᴀᴅ ɪɴᴠᴇɴᴛᴏʀʏ."
+  inventory-not-found: "<prefix> <red>ɪɴᴠᴇɴᴛᴏʀʏ ɴᴏᴛ ꜰᴏᴜɴᴅ."
+
+  spy-enabled: "<prefix> <white>ꜱᴘʏ ᴍᴏᴅᴇ ᴇɴᴀʙʟᴇᴅ."
+  spy-disabled: "<prefix> <white>ꜱᴘʏ ᴍᴏᴅᴇ ᴅɪꜱᴀʙʟᴇᴅ."
+
+  ignore-added: "<prefix> <white>ʏᴏᴜ ᴀʀᴇ ɴᴏᴡ ɪɢɴᴏʀɪɴɢ <#34ebd8><player><white>."
+  ignore-removed: "<prefix> <white>ʏᴏᴜ ᴀʀᴇ ɴᴏ ʟᴏɴɢᴇʀ ɪɢɴᴏʀɪɴɢ <#34ebd8><player><white>."
+
+  ignore-self: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ɪɢɴᴏʀᴇ ʏᴏᴜʀꜱᴇʟꜰ."
+
+  ignoring: "<prefix> <white>You are ignoring <#34ebd8><player> <white>ᴀɴᴅ ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ꜱᴇɴᴅ ᴍᴇꜱꜱᴀɢᴇꜱ ᴛᴏ ᴛʜᴇᴍ."
+  # Only a thing in single-server instances.
+  ignoring-you: "<prefix> <white><#34ebd8><player> <white>ɪꜱ ɪɢɴᴏʀɪɴɢ ʏᴏᴜ. ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ ʜᴀꜱ ɴᴏᴛ ʙᴇᴇɴ ᴅᴇʟɪᴠᴇʀᴇᴅ."
+
+  chat-toggle-enabled: "<prefix> <white>ᴄʜᴀᴛ ɪꜱ ɴᴏᴡ ᴇɴᴀʙʟᴇᴅ."
+  chat-toggle-disabled: "<prefix> <white>ᴄʜᴀᴛ ɪꜱ ɴᴏᴡ ᴅɪꜱᴀʙʟᴇᴅ."
+
+  chat-muted: "<prefix> <red>ᴄʜᴀᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴍᴜᴛᴇᴅ. ᴏɴʟʏ ꜱᴛᴀꜰꜰ ᴍᴇᴍʙᴇʀꜱ ᴄᴀɴ ᴛᴀʟᴋ."
+  chat-mute-toggle-enabled: "<prefix> <white>ᴄʜᴀᴛ ɪꜱ ɴᴏᴡ ᴍᴜᴛᴇᴅ."
+  chat-mute-toggle-disabled: "<prefix> <white>ᴄʜᴀᴛ ɪꜱ ɴᴏᴡ ᴜɴᴍᴜᴛᴇᴅ."
+  chat-mute-broadcast-enabled: "<prefix> <white>ᴄʜᴀᴛ ɪꜱ ɴᴏᴡ ᴍᴜᴛᴇᴅ. ʏᴏᴜ ᴄᴀɴ'ᴛ ᴛᴀʟᴋ ᴀɴʏᴍᴏʀᴇ."
+  chat-mute-broadcast-disabled: "<prefix> <white>ᴄʜᴀᴛ ɪꜱ ɴᴏᴡ ᴜɴᴍᴜᴛᴇᴅ. ʏᴏᴜ ᴄᴀɴ ᴛᴀʟᴋ ᴀɢᴀɪɴ."

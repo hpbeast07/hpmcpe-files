@@ -1,0 +1,435 @@
+Crate:
+  # https://docs.crazycrew.us/docs/plugins/crazycrates/misc/crate-types
+
+  # Make sure to check out the wiki for anything not explained here.
+  # https://docs.crazycrew.us/docs/category/crazycrates
+
+  # See CosmicCrate.yml or CasinoCrate.yml to see how the Cosmic/Casino CrateType works.
+  CrateType: Vote
+  # Starting amount of keys when the player 1st joins.
+  StartingKeys: 0
+  # The amount of keys required to use the crate.
+  RequiredKeys: 1
+  # Max amount of crates that can be opened at once using /crates mass-open
+  Max-Mass-Open: 10
+  # If the crate shows in the /crates.
+  # If the type is QuickCrate/CrateOnTheGo/FireCracker, They will not work as they require a Physical Crate.
+  InGUI: true
+  # Slot the item is in the GUI.
+  Slot: 33
+  # Enables/Disables the Broadcasts message when they open a crate.
+  OpeningBroadCast: true
+  # Message that is broadcast when opening the crate.
+  BroadCast: "%prefix%<bold><gold>%player%</bold><reset> <gray>is opening a <bold><gradient:#FF6A00:#FFD166>Vote Crate</gradient></bold>"
+  # This section is related to commands opening when a crate is opened.
+  opening-command:
+    # If the commands should be sent or not.
+    toggle: false
+    # The commands to run when the crate opens.
+    # Supports all placeholderapi placeholders
+    # Supports %prefix which returns our prefix, %player% which uses the player name
+    commands:
+      - "put your command here."
+  sound:
+    # The sound options when the animation is cycling.
+    cycle-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use.
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "block.note_block.xylophone"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+    # The sound options when an item is clicked.
+    click-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "ui.button.click"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+    # The sound options when a crate ends.
+    stop-sound:
+      # If sound should be enabled or not.
+      toggle: true
+      # The type of sound to use. Custom sounds from texture packs are supported!
+      # https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+      value: "entity.player.levelup"
+      # The volume of the pitch.
+      volume: 1.0
+      # The speed of the sound.
+      pitch: 1.0
+  # A default message if the prize doesn't have any Messages
+  # i.e. Messages: [] or the value isn't there.
+  Prize-Message:
+    - "<gray>You have won <red>%reward% <gray>from <red>%crate%."
+  # A list of commands to run by default on every prize.
+  # If you do not want these commands to run, set this to []
+  Prize-Commands: []
+  # Global Settings
+  Settings:
+    # Broadcast a message to the server
+    Broadcast:
+      # If the messages should be sent.
+      Toggle: true
+      # The messages to broadcast.
+      Messages:
+        - "<red>%player% won the prize <yellow>%reward%."
+      # If the player has this permission, they don't get the broadcast.
+      Permission: ""
+    # Settings related to rewards.
+    Rewards:
+      # Should a yes/no popup be made, to ask if they want to keep the prize?
+      Re-Roll-Spin: false
+      # Should there be a limit to how many times they can re-roll?
+      Permission:
+        Toggle: false
+        # This will define how many permissions will be registered to the server per crate.
+        # i.e. crazycrates.respin.crate_name.1-20
+        # It will simply register multiple permissions, so it shows up in things like LuckPerms.
+        Max-Cap: 20
+  # Item the crate is in the GUI
+  Item: "orange_shulker_box"
+  # The custom model data of the item, -1 is disabled.
+  Custom-Model-Data: -1
+  # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+  # Set this to blank for it to do nothing.
+  Model:
+    # The namespace i.e. nexo
+    Namespace: ""
+    # The id i.e. emerald_helmet
+    Id: ""
+  # If the crate in the main /crates is glowing or not.
+  Glowing: false
+  # Name of the item in the GUI.
+  Name: "<bold><gradient:#FF6A00:#FFD166>Vote Crate</gradient></bold>"
+  # The lore of the item in the GUI.
+  Lore:
+    - "<gray>This crate contains strange objects."
+    - "<gray>You have <gold>%keys% keys <gray>to open this crate with."
+    - "<gray>You have opened this crate: <gold>%crate_opened% times"
+    - "<gray>(<yellow>!<gray>) Right click to view rewards."
+  Preview:
+    # The name of the inventory for the preview menu.
+    Name: "<gradient:#084CFB:#ADF3FD>Vote Crate Preview</gradient>"
+    # Turn on and off the preview for this crate.
+    Toggle: true
+    # How many rows should the preview be? You can use 1-6.
+    Rows: 6
+    # Settings related to the glass in the preview.
+    Glass:
+      # Turn the glass border in the preview on and off.
+      Toggle: true
+      # The name of the border item.
+      Name: " "
+      # The item that shows in the border. Can be glass or any other item.
+      Item: "gray_stained_glass_pane"
+      # The custom model data of the item, -1 is disabled.
+      Custom-Model-Data: -1
+      # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+      # Set this to blank for it to do nothing.
+      Model:
+        # The namespace i.e. nexo
+        Namespace: ""
+        # The id i.e. emerald_helmet
+        Id: ""
+  PhysicalKey:
+    # Name of the Key.
+    Name: "<bold><gradient:#FF6A00:#FFD166>Vote Crate Key</gradient></bold>"
+    # Lore of the Key.
+    Lore:
+      - "<gradient:#084CFB:#ADF3FD>A fancy key to open a Vote crate!</gradient>"
+    # The item the key is.
+    Item: "orange_dye"
+    # The custom model data of the item, -1 is disabled.
+    Custom-Model-Data: -1
+    # The item model, Mojang introduced this in 1.21.4... this replaces custom model data!
+    # Set this to blank for it to do nothing.
+    Model:
+      # The namespace i.e. nexo
+      Namespace: ""
+      # The id i.e. emerald_helmet
+      Id: ""
+    # Makes the key look enchanted.
+    Glowing: true
+  # Settings for the holograms.
+  Hologram:
+    # Toggle on and off the holograms for the crates.
+    Toggle: true
+    # The height of the hologram above the crate.
+    Height: 1.5
+    # The distance the hologram can be seen.
+    Range: 8
+    # How often should the hologram update? -1 is disabled.
+    Update-Interval: -1
+    # The background color of the hologram. It uses hex colors. This only works with CMI/FancyHolograms
+    # Set the color to transparent if you don't want any color.
+    Color: "transparent"
+    # The message that will be displayed above the crate.
+    # Note: MiniMessage or Color Codes being supported is depending on the 'holograms' plugin.
+    Message:
+      - "<bold><gradient:#FF6A00:#FFD166>Vote Crate</gradient></bold>"
+  # All the prizes that can be obtained in the Crate.
+  # These prizes do not require any extra configuration
+  # They will give the prizes based on what's already below.
+  # See the AdvancedExample.yml for a more advanced crate.
+  Prizes:
+    "1":
+      DisplayName: "<bold><yellow>$300</bold>"
+      DisplayItem: "sunflower"
+      Weight: 60
+      Commands:
+        - "eco give %player% 300"
+
+    "2":
+      DisplayName: "<bold><yellow>$500</bold>"
+      DisplayItem: "sunflower"
+      Weight: 55
+      Commands:
+        - "eco give %player% 500"
+
+    "3":
+      DisplayName: "<bold><yellow>$700</bold>"
+      DisplayItem: "sunflower"
+      Weight: 50
+      Commands:
+        - "eco give %player% 700"
+
+    "4":
+      DisplayName: "<bold><green>Iron Ingot x16</bold>"
+      DisplayItem: "iron_ingot"
+      DisplayAmount: 16
+      Weight: 55
+      Items:
+        - "Item:iron_ingot, Amount:16"
+
+    "5":
+      DisplayName: "<bold><green>Emerald x16</bold>"
+      DisplayItem: "emerald"
+      DisplayAmount: 16
+      Weight: 50
+      Items:
+        - "Item:emerald, Amount:16"
+
+    "6":
+      DisplayName: "<bold><aqua>Diamond x16</bold>"
+      DisplayItem: "diamond"
+      DisplayAmount: 16
+      Weight: 45
+      Items:
+        - "Item:diamond, Amount:16"
+
+    "7":
+      DisplayName: "<bold><gold>Golden Apple</bold>"
+      DisplayItem: "golden_apple"
+      Weight: 45
+      Items:
+        - "Item:golden_apple"
+
+    "8":
+      DisplayName: "<bold><gray>Arrow x32</bold>"
+      DisplayItem: "arrow"
+      DisplayAmount: 32
+      Weight: 50
+      Items:
+        - "Item:arrow, Amount:32"
+
+    "9":
+      DisplayName: "<bold><green>Bread x16</bold>"
+      DisplayItem: "bread"
+      DisplayAmount: 16
+      Weight: 55
+      Items:
+        - "Item:bread, Amount:16"
+
+    "10":
+      DisplayName: "<bold><green>Cooked Beef x16</bold>"
+      DisplayItem: "cooked_beef"
+      DisplayAmount: 16
+      Weight: 55
+      Items:
+        - "Item:cooked_beef, Amount:16"
+
+    "11":
+      DisplayName: "<bold><aqua>XP Bottle x16</bold>"
+      DisplayItem: "experience_bottle"
+      DisplayAmount: 16
+      Weight: 50
+      Items:
+        - "Item:experience_bottle, Amount:16"
+
+    "12":
+      DisplayName: "<bold><gray>Cobblestone x64</bold>"
+      DisplayItem: "cobblestone"
+      DisplayAmount: 64
+      Weight: 55
+      Items:
+        - "Item:cobblestone, Amount:64"
+
+    "13":
+      DisplayName: "<bold><dark_green>Oak Log x32</bold>"
+      DisplayItem: "oak_log"
+      DisplayAmount: 32
+      Weight: 50
+      Items:
+        - "Item:oak_log, Amount:32"
+
+    "14":
+      DisplayName: "<bold><blue>Iron Sword</bold>"
+      DisplayItem: "iron_sword"
+      DisplayEnchantments:
+        - "sharpness:1"
+      Weight: 40
+      Items:
+        - "Item:iron_sword, sharpness:1"
+
+    "15":
+      DisplayName: "<bold><blue>Bow</bold>"
+      DisplayItem: "bow"
+      DisplayEnchantments:
+        - "power:1"
+      Weight: 40
+      Items:
+        - "Item:bow, power:1"
+
+    "16":
+      DisplayName: "<bold><light_purple>Ender Pearl x4</bold>"
+      DisplayItem: "ender_pearl"
+      DisplayAmount: 4
+      Weight: 40
+      Items:
+        - "Item:ender_pearl, Amount:4"
+
+    "17":
+      DisplayName: "<bold><yellow>Torch x32</bold>"
+      DisplayItem: "torch"
+      DisplayAmount: 32
+      Weight: 50
+      Items:
+        - "Item:torch, Amount:32"
+
+    "18":
+      DisplayName: "<bold><blue>Water Bucket</bold>"
+      DisplayItem: "water_bucket"
+      Weight: 35
+      Items:
+        - "Item:water_bucket"
+
+    "19":
+      DisplayName: "<bold><red>Lava Bucket</bold>"
+      DisplayItem: "lava_bucket"
+      Weight: 30
+      Items:
+        - "Item:lava_bucket"
+
+    "20":
+      DisplayName: "<bold><green>$1000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 30
+      Commands:
+        - "eco give %player% 1000"
+
+    "21":
+      DisplayName: "<bold><green>General Crate Key</bold>"
+      DisplayItem: "lime_dye"
+      Weight: 20
+      Commands:
+        - "cc give physical generalcrate 1 %player%"
+
+    "22":
+      DisplayName: "<bold><blue>Advanced Crate Key</bold>"
+      DisplayItem: "red_dye"
+      Weight: 10
+      Commands:
+        - "cc give physical advancedcrate 1 %player%"
+
+    "23":
+      DisplayName: "<bold><yellow>Vote Crate Key</bold>"
+      DisplayItem: "orange_dye"
+      Weight: 15
+      Commands:
+        - "cc give physical votecrate 1 %player%"
+
+    "24":
+      DisplayName: "<bold><red>Rare Crate Key</bold>"
+      DisplayItem: "light_blue_dye"
+      Weight: 8
+      Commands:
+        - "cc give physical rarecrate 1 %player%"
+
+    "25":
+      DisplayName: "<bold><gold>$2000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 25
+      Commands:
+        - "eco give %player% 2000"
+
+    "26":
+      DisplayName: "<bold><green>Emerald x16</bold>"
+      DisplayItem: "emerald"
+      DisplayAmount: 16
+      Weight: 30
+      Items:
+        - "Item:emerald, Amount:16"
+
+    "27":
+      DisplayName: "<bold><aqua>Diamond x4</bold>"
+      DisplayItem: "diamond"
+      DisplayAmount: 4
+      Weight: 25
+      Items:
+        - "Item:diamond, Amount:4"
+
+    "28":
+      DisplayName: "<bold><gold>Golden Apple x3</bold>"
+      DisplayItem: "golden_apple"
+      DisplayAmount: 3
+      Weight: 25
+      Items:
+        - "Item:golden_apple, Amount:3"
+
+    "29":
+      DisplayName: "<bold><dark_green>$5000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 12
+      Commands:
+        - "eco give %player% 5000"
+
+    "30":
+      DisplayName: "<bold><red>$10000</bold>"
+      DisplayItem: "sunflower"
+      Weight: 20
+      Firework: true
+      Commands:
+        - "eco give %player% 10000"
+    "31":
+      DisplayName: "<bold><dark_purple>Enchanting Table</bold>"
+      DisplayItem: "enchanting_table"
+      DisplayAmount: 1
+      Weight: 20
+      Items:
+        - "Item:enchanting_table, Amount:1"
+
+    "32":
+      DisplayName: "<bold><dark_red>Netherite Hoe</bold>"
+      DisplayItem: "netherite_hoe"
+      DisplayAmount: 1
+      Weight: 10
+      Items:
+        - "Item:netherite_hoe, Amount:1"
+
+    "33":
+      DisplayName: "<bold><red>Netherite Sword</bold>"
+      DisplayItem: "netherite_sword"
+      DisplayEnchantments:
+        - "sharpness:5"
+      DisplayAmount: 1
+      Weight: 5
+      Firework: true
+      Items:
+        - "Item:netherite_sword, sharpness:5"    

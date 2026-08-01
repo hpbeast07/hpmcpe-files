@@ -1,0 +1,53 @@
+flood:
+  enabled: true
+  max-repeating: 10
+  max-message-length: 80
+  message: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ꜰʟᴏᴏᴅ ᴛʜᴇ ᴄʜᴀᴛ."
+
+domain:
+  enabled: true
+  message: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ꜱᴇɴᴅ ᴅᴏᴍᴀɪɴꜱ ɪɴ ᴛʜᴇ ᴄʜᴀᴛ."
+
+minimessage:
+  enabled: true
+  # should we block ALL the minimessage tags? (including color tags).
+  # if disabled, we only block a select few such as: click, hover, etc.
+  # however, I recommend you keep this true
+  block-all: true
+  message: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ꜱᴇɴᴅ ᴍɪɴɪᴍᴇꜱꜱᴀɢᴇ ᴛᴀɢꜱ."
+
+phone:
+  enabled: true
+  message: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ꜱᴇɴᴅ ᴘʜᴏɴᴇ ɴᴜᴍʙᴇʀꜱ."
+
+ip:
+  enabled: true
+  message: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ꜱᴇɴᴅ ɪᴘ ᴀᴅᴅʀᴇꜱꜱᴇꜱ."
+
+similarity:
+  enabled: false
+  max-time-between: 60 # in seconds
+  distance: 3 # in characters, the distance between the two messages. allay uses levenshtein distance.
+  messages-to-check: 5 # the number of messages to check for similarity
+  message: "<prefix> <red>ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇꜱ ꜱᴇᴇᴍꜱ ꜱɪᴍɪʟᴀʀ."
+
+cooldown:
+  enabled: true
+  seconds: 3 # the cooldown time in seconds
+  message: "<prefix> <red>ʏᴏᴜ ᴍᴜꜱᴛ ᴡᴀɪᴛ ᴀᴛ ʟᴇᴀꜱᴛ 3 ꜱᴇᴄᴏɴᴅꜱ ʙᴇꜰᴏʀᴇ ꜱᴇɴᴅɪɴɢ ᴀɴᴏᴛʜᴇʀ ᴍᴇꜱꜱᴀɢᴇ."
+
+caps:
+  enabled: false
+  max-caps: 5 # the maximum number of caps in a message
+  message: "<prefix> <red>ʏᴏᴜ ᴀʀᴇ ᴜꜱɪɴɢ ᴛᴏᴏ ᴍᴜᴄʜ ᴄᴀᴘꜱ."
+  bypass-usernames: false # should we allow caps if it's in a player's name
+
+regex:
+  enabled: true
+
+  message: "<prefix> <red>ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴀɪɴꜱ ᴀ ꜰᴏʀʙɪᴅᴅᴇɴ ᴡᴏʀᴅ."
+
+  # don't know how to generate regexes? me neither.
+  # use gemini 2.5 thinking (or flash). it is powerful and can generate regexes for you.
+  regex-list:
+    - '\b(?i)(?:(?:f|ph|ƒ)+[\W_]*[uμv0\*@\!\#\$\%\^\&\.]+[\W_]*[c¢©kx]+[\W_]*[kx]+)\b' # regex for "fuck"

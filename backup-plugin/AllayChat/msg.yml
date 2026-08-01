@@ -1,0 +1,21 @@
+enabled: true
+
+filter: true # should filters be applied to private messages?
+
+sound: "ui.hud.bubble_pop" # keep it empty to disable sound
+
+messages:
+  not-found: "<prefix> <red>ᴘʟᴀʏᴇʀ ɴᴏᴛ ꜰᴏᴜɴᴅ."
+  self: "<prefix> <red>ʏᴏᴜ ᴄᴀɴ ɴᴏᴛ ᴍᴇꜱꜱᴀɢᴇ ʏᴏᴜʀꜱᴇʟꜰ."
+  format-target: "<#34ebd8><player> <gray>-> <#34ebd8>ʏᴏᴜ<gray>: <white><message>"
+  format-self: "<#34ebd8>ʏᴏᴜ <gray>-> <#34ebd8><player><gray>: <white><message>"
+  no-reply: "<prefix> <red>ʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴏɴᴇ ᴛᴏ ʀᴇᴘʟʏ ᴛᴏ :("
+  spy: "<dark_gray>[<#34ebd8>SPY<dark_gray>] <#34ebd8><from> <gray>-> <#34ebd8><to><gray>: <white><message>"
+
+  toggle-enabled: "<prefix> <white>ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ᴀʀᴇ ɴᴏᴡ ᴇɴᴀʙʟᴇᴅ."
+  toggle-disabled: "<prefix> <white>ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ᴀʀᴇ ɴᴏᴡ ᴅɪꜱᴀʙʟᴇᴅ."
+
+  disabled: "<prefix> <red>ꜱɪɴᴄᴇ ʏᴏᴜ ᴅᴏɴ'ᴛ ᴀᴄᴄᴇᴘᴛ ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ, ʏᴏᴜ ᴄᴀɴ'ᴛ ꜱᴇɴᴅ ᴏɴᴇ."
+  disabled-other: "<prefix> <red><player> ᴅᴏᴇꜱ ɴᴏᴛ ᴀᴄᴄᴇᴘᴛ ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ."
+
+  empty-message: "<prefix> <red>ᴄᴀɴ ɴᴏᴛ ꜱᴇɴᴅ ᴀɴ ᴇᴍᴘᴛʏ ᴍᴇꜱꜱᴀɢᴇ."

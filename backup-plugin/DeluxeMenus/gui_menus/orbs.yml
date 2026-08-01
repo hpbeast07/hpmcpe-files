@@ -1,0 +1,222 @@
+menu_title: "&8✦ &2&lOrbs Shop"
+open_command: orbshop
+size: 54
+
+items:
+  border:
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: " "
+    slots:
+      - 0-8
+      - 9
+      - 17
+      - 18
+      - 26
+      - 27
+      - 35
+      - 36-44
+      - 45-53
+
+  # =========================
+  # CRATE KEYS
+  # =========================
+  rare_key:
+    material: light_blue_dye
+    slot: 11
+    display_name: "&b&lRare Crate Key"
+    lore:
+      - "&7Buy 1 Rare key"
+      - "&eCost: 100 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: has money
+          amount: 100
+          placeholder: "%playerpoints_points%"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 100"
+      - "[console] cc give p rarecrate 1 %player_name%"
+      - "[message] &aYou bought &b&lRare Crate Key &afor &6100 ⛃"
+
+  Advanced_key:
+    material: red_dye
+    slot: 13
+    display_name: "&c&lAdvanced Crate Key"
+    lore:
+      - "&7Buy 1 Advanced key"
+      - "&eCost: 150 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: has money
+          amount: 150
+          placeholder: "%playerpoints_points%"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 150"
+      - "[console] cc give p Advancedcrate 1 %player_name%"
+      - "[message] &aYou bought &c&lAdvanced Crate Key &afor &150 ⛃"
+
+  Eternal_key:
+    material: black_dye
+    slot: 15
+    display_name: "&0&lEternal Crate Key"
+    lore:
+      - "&7Buy 1 Eternal key"
+      - "&eCost: 200 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: has money
+          amount: 200
+          placeholder: "%playerpoints_points%"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 200"
+      - "[console] cc give p Eternalcrate 1 %player_name%"
+      - "[message] &aYou bought &0&lEternal Crate Key &afor &6200 ⛃"
+
+  # =========================
+  # SPAWNERS
+  # =========================
+  cow_spawner:
+    material: SPAWNER
+    slot: 20
+    display_name: "&f&lCow Spawner"
+    lore:
+      - "&7Farm animal spawner"
+      - "&eCost: &6200 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "200"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 200"
+      - "[console] silkspawners give %player_name% cow 1"
+      - "[message] &aYou bought &fCow Spawner "
+
+  iron_golem_spawner:
+    material: SPAWNER
+    slot: 21
+    display_name: "&7&lIron Golem Spawner"
+    lore:
+      - "&7Best iron farm spawner"
+      - "&eCost: &6400 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "400"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 400"
+      - "[console] silkspawners give %player_name% iron_golem 1"
+      - "[message] &aYou bought &7Iron Golem Spawner"
+
+  enderman_spawner:
+    material: SPAWNER
+    slot: 22
+    display_name: "&5&lEnderman Spawner"
+    lore:
+      - "&7XP farm favorite"
+      - "&eCost: &6350 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "350"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 350"
+      - "[console] silkspawners give %player_name% enderman 1"
+      - "[message] &aYou bought &5Enderman Spawner"
+
+  skeleton_spawner:
+    material: SPAWNER
+    slot: 23
+    display_name: "&f&lSkeleton Spawner"
+    lore:
+      - "&7Arrow & bone farm"
+      - "&eCost: &6400 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "400"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 400"
+      - "[console] silkspawners give %player_name% skeleton 1"
+      - "[message] &aYou bought &fSkeleton Spawner"
+
+  spider_spawner:
+    material: SPAWNER
+    slot: 24
+    display_name: "&8&lSpider Spawner"
+    lore:
+      - "&7String farm"
+      - "&eCost: &6300 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "300"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 300"
+      - "[console] silkspawners give %player_name% spider 1"
+      - "[message] &aYou bought &8Spider Spawner"
+
+  zombie_spawner:
+    material: SPAWNER
+    slot: 29
+    display_name: "&2&lZombie Spawner"
+    lore:
+      - "&7Rotten flesh farm"
+      - "&eCost: &6300 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "300"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 300"
+      - "[console] silkspawners give %player_name% zombie 1"
+      - "[message] &aYou bought &2Zombie Spawner"
+
+  chicken_spawner:
+    material: SPAWNER
+    slot: 30
+    display_name: "&e&lChicken Spawner"
+    lore:
+      - "&7Food farm"
+      - "&eCost: &6200 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "200"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 200"
+      - "[console] silkspawners give %player_name% chicken 1"
+      - "[message] &aYou bought &eChicken Spawner"
+
+  slime_spawner:
+    material: SPAWNER
+    slot: 31
+    display_name: "&a&lSlime Spawner"
+    lore:
+      - "&7Slime farm"
+      - "&eCost: 350 ⛃"
+    left_click_requirement:
+      requirements:
+        has_points:
+          type: ">="
+          input: "%playerpoints_points%"
+          output: "350"
+    left_click_commands:
+      - "[console] playerpoints:p take %player_name% 350"
+      - "[console] silkspawners give %player_name% slime 1"
+      - "[message] &aYou bought &aSlime Spawner"

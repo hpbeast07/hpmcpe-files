@@ -1,0 +1,36 @@
+2026-04-09 19:02:21 jdbc[3]: exception
+java.sql.SQLException: GeneralError
+	at AxVaults-2.12.1.jar//org.h2.message.DbException.convert(DbException.java:400)
+	at AxVaults-2.12.1.jar//org.h2.message.DbException.toSQLException(DbException.java:367)
+	at AxVaults-2.12.1.jar//org.h2.message.TraceObject.logAndConvert(TraceObject.java:365)
+	at AxVaults-2.12.1.jar//org.h2.jdbc.JdbcConnection.close(JdbcConnection.java:368)
+	at AxVaults-2.12.1.jar//com.artillexstudios.axvaults.database.impl.H2.disable(H2.java:224)
+	at AxVaults-2.12.1.jar//com.artillexstudios.axvaults.AxVaults.disable(AxVaults.java:147)
+	at AxVaults-2.12.1.jar//com.artillexstudios.axvaults.libs.axapi.AxPlugin.onDisable(AxPlugin.java:172)
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:285)
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:242)
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugins(PaperPluginInstanceManager.java:166)
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugins(PaperPluginManagerImpl.java:97)
+	at org.bukkit.plugin.SimplePluginManager.disablePlugins(SimplePluginManager.java:541)
+	at org.bukkit.craftbukkit.CraftServer.disablePlugins(CraftServer.java:612)
+	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:1020)
+	at net.minecraft.server.dedicated.DedicatedServer.stopServer(DedicatedServer.java:908)
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1371)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NoClassDefFoundError: org/h2/api/ErrorCode
+	at AxVaults-2.12.1.jar//org.h2.message.DbException.getJdbcSQLException(DbException.java:475)
+	at AxVaults-2.12.1.jar//org.h2.message.DbException.get(DbException.java:212)
+	at AxVaults-2.12.1.jar//org.h2.mvstore.db.Store.close(Store.java:402)
+	at AxVaults-2.12.1.jar//org.h2.engine.Database.closeOpenFilesAndUnlock(Database.java:1261)
+	at AxVaults-2.12.1.jar//org.h2.engine.Database.closeImpl(Database.java:1225)
+	at AxVaults-2.12.1.jar//org.h2.engine.Database.close(Database.java:1144)
+	at AxVaults-2.12.1.jar//org.h2.engine.Database.removeSession(Database.java:1072)
+	at AxVaults-2.12.1.jar//org.h2.engine.SessionLocal.close(SessionLocal.java:899)
+	at AxVaults-2.12.1.jar//org.h2.jdbc.JdbcConnection.close(JdbcConnection.java:360)
+	... 14 more
+Caused by: java.lang.ClassNotFoundException: org.h2.api.ErrorCode
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:208)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:175)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 23 more

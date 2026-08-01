@@ -1,0 +1,109 @@
+MyAnimation1:
+  change-interval: 100
+  texts:
+    - '&d-&3--------------'
+    - '&3-&d-&3-------------'
+    - '&3--&d-&3------------'
+    - '&3---&d-&3-----------'
+    - '&3----&d-&3----------'
+    - '&3-----&d-&3---------'
+    - '&3------&d-&3--------'
+    - '&3-------&d-&3-------'
+    - '&3--------&d-&3------'
+    - '&3---------&d-&3-----'
+    - '&3----------&d-&3----'
+    - '&3-----------&d-&3---'
+    - '&3------------&d-&3--'
+    - '&3-------------&d-&3-'
+    - '&3--------------&d-'
+    - '&3-------------&d-&3-'
+    - '&3------------&d-&3--'
+    - '&3-----------&d-&3---'
+    - '&3----------&d-&3----'
+    - '&3---------&d-&3-----'
+    - '&3--------&d-&3------'
+    - '&3-------&d-&3-------'
+    - '&3------&d-&3--------'
+    - '&3-----&d-&3---------'
+    - '&3----&d-&3----------'
+    - '&3---&d-&3-----------'
+    - '&3--&d-&3------------'
+    - '&3-&d-&3-------------'
+    - '&d-&3--------------'
+ServerName:
+  change-interval: 300
+  texts:
+  - '&c&lHPmcpe'
+  - '&c&n&lHPmcpe'
+  - '&b&lHPmcpe'
+  - '&b&l&nHPmcpe'
+  - '&e&lHPmcpe'
+  - '&e&n&lHPmcpe'
+web:
+  change-interval: 250 
+  texts:
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&6w&eww.hpmcpe.in'
+  - '&ew&6w&ew.hpmcpe.in'
+  - '&eww&6w&e.hpmcpe.in'
+  - '&ewww&6.&ehpmcpe.in'
+  - '&ewww.&6h&epmcpe.in'
+  - '&ewww.h&6p&emcpe.in'
+  - '&ewww.hp&6m&ecpe.in'
+  - '&ewww.hpm&6c&epe.in'
+  - '&ewww.hpmc&6p&ee.in'
+  - '&ewww.hpmcp&6e&e.in'
+  - '&ewww.hpmcpe&6.&ein'
+  - '&ewww.hpmcpe.&6i&en'
+  - '&ewww.hpmcpe.i&6n'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+  - '&ewww.hpmcpe.in'
+vote:
+  change-interval: 1000
+  texts:
+  - '&avote.domain.com'
+  - '&a&nvote.domain.com'
+  - '&5vote.domain.com'
+  - '&5&nvote.domain.com'
+Welcome:
+  change-interval: 400
+  texts:
+  - '&7&lW_'
+  - '&7&lW_'
+  - '&7&lWe_'
+  - '&7&lWel_'
+  - '&7&lWelc_'
+  - '&7&lWelco_'
+  - '&7&lWelcom_'
+  - '&7&lWelcome_'
+  - '&7&lWelcome_'
+  - '&7&lWelcome_'
+  - '&7&lWelcome_'
+  - '&7&lWelcom_'
+  - '&7&lWelco_'
+  - '&7&lWelc_'
+  - '&7&lWel_'
+  - '&7&lWe_'
+  - '&7&lW_'
+  - '&7&lW_'
+time:
+  change-interval: 3000
+  texts:
+    - '&7Time &b%time%'
+    - '&7Date &b%date%'
+barcolors:
+  change-interval: 1000
+  texts:
+    - RED
+    - BLUE
+    - GREEN
+    - YELLOW
