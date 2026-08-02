@@ -1,0 +1,541 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  rewards1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 45.5
+      y: 34.5
+      z: 4.5
+      yaw: 91.49457
+      pitch: 0.0
+    visibility_distance: 50
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lʀ&#8629E7&lᴇ&#7452E7&lᴡ&#637BE8&lᴀ&#52A4E8&lʀ&#40CDE8&lᴅ&#2FF6E8&lꜱ'
+    - '&8&m &r &bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴏᴘᴇɴ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  afk1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 131.40829467773438
+      y: 35.5
+      z: 47.57096862792969
+      yaw: 91.04883
+      pitch: 8.399999
+    visibility_distance: 20
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&2&l» &a&lᴀꜰᴋ ꜱᴘᴏᴛ &2&l«'
+    - '&7&m▬▬▬▬▬▬▬▬▬▬▬▬▬▬'
+    - '&a☘ &fʀᴇʟᴀx ᴀɴᴅ ᴇᴀʀɴ &2ʀᴇᴡᴀʀᴅꜱ'
+    - '&a☘ &ᴇᴀʀɴ &2$2000 &fᴇᴠᴇʀʏ &230ᴍ'
+    - '&a☘ &fᴇᴀʀɴ &21 ɢᴇɴᴇʀᴀʟ ᴋᴇʏ &fᴇᴠᴇʀʏ &21ʜʀ'
+    - '&a☘ &fᴅᴏɴ''ᴛ ʟᴏɢ ᴏᴜᴛ, ᴊᴜꜱᴛ &2ꜱɪᴛ!'
+    - '&7&m▬▬▬▬▬▬▬▬▬▬▬▬▬▬'
+    - '&2&l» &a&lʀᴇʟᴀx ʜᴇʀᴇ &2&l«'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  RTP1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 46.5
+      y: 34.5
+      z: 0.5
+      yaw: -88.505615
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&9&l» &#8188B2ʀ&#7D88B6ᴀ&#7987B9ɴ&#7687BDᴅ&#7287C1ᴏ&#6E87C4ᴍ &#6786CCᴛ&#6386CFᴇ&#5F85D3ʟ&#5B85D6ᴇ&#5785DAᴘ&#5485DEᴏ&#5084E1ʀ&#4C84E5ᴛ
+      &9&l«'
+    - '&8&m &r &fᴛʀᴀᴠᴇʟ ᴛᴏ &#8B68FCᴜ&#8664F7ɴ&#8161F2ᴄ&#7C5DEDʜ&#7659E8ᴀ&#7155E3ʀ&#6C52DEᴛ&#674ED9ᴇ&#624AD3ᴅ
+      &#5843C9ʟ&#523FC4ᴀ&#4D3BBFɴ&#4838BAᴅ&#4334B5ꜱ'
+    - '&8&m &r &fᴄᴏꜱᴛ: &f&lꜰʀᴇᴇ'
+    - '&9&l» &#360B9B/&#4C3CB8ʀ&#636DD4ᴛ&#799EF1ᴘ&r &9&l«'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  HELP1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 42.5
+      y: 33.5
+      z: 12.5
+      yaw: -93.30462
+      pitch: 0.0
+    visibility_distance: 30
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lꜱ&#8629E7&lʜ&#7452E7&lᴏ&#637BE8&lᴘ'
+    - '&8&m &r &bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴏᴘᴇɴ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  quest1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 44.5
+      y: 33.5
+      z: -7.5
+      yaw: -87.60431
+      pitch: 0.0
+    visibility_distance: 50
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lǫ&#8629E7&lᴜ&#7452E7&lᴇ&#637BE8&lꜱ&#52A4E8&lᴛ&#40CDE8&lꜱ'
+    - '&8&m &r &bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴏᴘᴇɴ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  loby2:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 4.53524112701416
+      y: 36.5
+      z: 0.5397835373878479
+      yaw: 91.18469
+      pitch: 89.250015
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.6
+    scale_y: 1.6
+    scale_z: 1.6
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 10.0
+    shadow_strength: 10.0
+    text:
+    - <gradient:#55FFFF:#5555FF><bold> ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ʜᴘᴍᴄᴘᴇ </bold></gradient>
+    - ʜᴇʏ, <yellow>%player_name%<white> ,ᴡᴇʟᴄᴏᴍᴇ
+    - ʏᴏᴜ ᴀʀᴇ ᴘʟᴀʏɪɴ ᴏɴ ᴏᴜʀ &e&k!!&r &a ꜱᴜʀᴠɪᴠᴀʟ ꜱᴇʀᴠᴇʀ &e&k!!&r
+    - ꜱᴛᴀʀᴛ ʏᴏᴜʀ ᴀᴅᴠᴇɴᴛᴜʀᴇ, ʙᴜɪʟᴅ ᴀɴᴅ ᴄᴏɴǫᴜᴇʀ
+    - '&7&o ʏᴏᴜ ᴀʀᴇ ᴄᴜʀʀᴇɴᴛʟʏ ᴀᴛ ꜱᴜʀᴠɪᴠᴀʟ ꜱᴘᴀᴡɴ'
+    - '&f ɴᴇᴇᴅ ʜᴇʟᴘ? ᴊᴏɪɴ ᴏᴜʀ ᴅɪꜱᴄᴏʀᴅ'
+    - '&1&l» &b ʜᴛᴛᴘꜱ://ᴅɪꜱᴄᴏʀᴅ.ɢɢ/ᴋ8xᴛᴋꜱ4ᴊ &r &1&l«'
+    - '&f ꜰᴏʀ ᴀɴʏ ʜᴇʟᴘ, ᴍᴇꜱꜱᴀɢᴇ ᴛʜᴇ ꜱᴛᴀꜰꜰ'
+    - '&7 ᴏʀ ᴀꜱᴋ ʏᴏᴜʀ ꜰʀɪᴇɴᴅꜱ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  vote1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 44.5
+      y: 33.5
+      z: 8.5
+      yaw: 93.44537
+      pitch: 0.0
+    visibility_distance: 30
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lʟ&#8629E7&lᴇ&#7452E7&lᴠ&#637BE8&lᴇ&#52A4E8&lʟ&#40CDE8&lꜱ'
+    - '&8&m &r &bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴏᴘᴇɴ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  streak1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 45.5
+      y: 34.5
+      z: -3.5
+      yaw: 95.69409
+      pitch: 84.29999
+    visibility_distance: 50
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lꜱ&#8629E7&lᴛ&#7452E7&lʀ&#637BE8&lᴇ&#52A4E8&lᴀ&#40CDE8&lᴋ&#2FF6E8&lꜱ'
+    - '&8&m &r &bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴏᴘᴇɴ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  ranks1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: -15.5
+      y: 38.73659896850586
+      z: 0.5
+      yaw: 22.264404
+      pitch: -5.10006
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#00a0a0&lʀ&#00c0c0&lᴀ&#00e0e0&lɴ&#00ffff&lᴋ&#e0ffff&lꜱ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  crates1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 69.48468780517578
+      y: 39.48605728149414
+      z: 135.46951293945312
+      yaw: 172.4231
+      pitch: -4.950003
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 6.0
+    scale_y: 6.0
+    scale_z: 6.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#53ADF0ᴄ&#47A0EDʀ&#3B94E9ᴀ&#2F87E6ᴛ&#8353DCᴇ&#D71ED2ꜱ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  global1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 22.977094650268555
+      y: 34.0
+      z: 10.99209976196289
+      yaw: 135.13477
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.1
+    scale_y: 1.1
+    scale_z: 1.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - ≡ &#D34A5CT&#D04D58O&#CE5054P &#C9554BG&#C65847L&#C35B43O&#C15E3FB&#BE603AA&#BC6336L
+      &#B6692EL&#B46C2AE&#B16E25V&#AF7121E&#AC741DL &f≡
+    - '&f1. %ajlb_lb_auraskills_power_1_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_1_alltime_value%'
+    - <white>2. %ajlb_lb_auraskills_power_2_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_2_alltime_value%
+    - 3. %ajlb_lb_auraskills_power_3_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_3_alltime_value%
+    - 4. %ajlb_lb_auraskills_power_4_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_4_alltime_value%
+    - 5. %ajlb_lb_auraskills_power_5_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_5_alltime_value%
+    - 6. %ajlb_lb_auraskills_power_6_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_6_alltime_value%
+    - 7. %ajlb_lb_auraskills_power_7_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_7_alltime_value%
+    - 8. %ajlb_lb_auraskills_power_8_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_8_alltime_value%
+    - 9. %ajlb_lb_auraskills_power_9_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_9_alltime_value%
+    - 10. %ajlb_lb_auraskills_power_10_alltime_name% <gray>- <white>%ajlb_lb_auraskills_power_10_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1
+    billboard: vertical
+    background: transparent
+  top_money:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 22.941116333007812
+      y: 34.0
+      z: -9.895848274230957
+      yaw: -17.97447
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.1
+    scale_y: 1.1
+    scale_z: 1.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - ≡ &#27D86ATO&#25CE81P &#23C597BA&#22BBAELA&#20B2C4NC&#20B2C4E &f≡
+    - <yellow>#1 <white>%ajlb_lb_vault_eco_balance_1_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_1_alltime_value_formatted%
+    - <yellow>#2 <white>%ajlb_lb_vault_eco_balance_2_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_2_alltime_value_formatted%
+    - <yellow>#3 <white>%ajlb_lb_vault_eco_balance_3_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_3_alltime_value_formatted%
+    - <yellow>#4 <white>%ajlb_lb_vault_eco_balance_4_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_4_alltime_value_formatted%
+    - <yellow>#5 <white>%ajlb_lb_vault_eco_balance_5_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_5_alltime_value_formatted%
+    - <yellow>#6 <white>%ajlb_lb_vault_eco_balance_6_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_6_alltime_value_formatted%
+    - <yellow>#7 <white>%ajlb_lb_vault_eco_balance_7_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_7_alltime_value_formatted%
+    - <yellow>#8 <white>%ajlb_lb_vault_eco_balance_8_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_8_alltime_value_formatted%
+    - <yellow>#9 <white>%ajlb_lb_vault_eco_balance_9_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_9_alltime_value_formatted%
+    - <yellow>#10 <white>%ajlb_lb_vault_eco_balance_10_alltime_name% <gray>- <green>$%ajlb_lb_vault_eco_balance_10_alltime_value_formatted%
+    text_shadow: false
+    see_through: true
+    text_alignment: center
+    update_text_interval: 1
+    billboard: vertical
+    background: transparent
+  cosmetics1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 42.5
+      y: 33.5
+      z: -11.5
+      yaw: 35.700104
+      pitch: 21.900036
+    visibility_distance: 30
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lᴄ&#8629E7&lᴏ&#7452E7&lꜱ&#637BE8&lᴍ&#52A4E8&lᴇ&#40CDE8&lᴛ&#2FF6E8&lɪ&#44E0DC&lᴄ&#4FD5D6&lꜱ'
+    - '&8&m &r &bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴏᴘᴇɴ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  AH1:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 58.5
+      y: 32.5
+      z: 35.5
+      yaw: -27.150635
+      pitch: 12.900033
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9700E7&lᴀ&#8629E7&lᴜ&#7452E7&lᴄ&#637BE8&lᴛ&#52A4E8&lɪ&#40CDE8&lᴏ&#2FF6E8&lɴ
+      &#44E0DC&lʜ&#4FD5D6&lᴏ&#5AC9D0&lᴜ&#64BECA&lꜱ&#6FB3C4&lᴇ'
+    - '&8&m &r &fʙᴇsᴛ ᴘʀɪᴄᴇs &8&m'
+    - '&7ᴄʟɪᴄᴋ ᴛᴏ ʙʀᴏᴡsᴇ ʟɪsᴛɪɴɢs'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    background: transparent
+  s_lobby:
+    type: TEXT
+    location:
+      world: lobby1
+      x: 5.5
+      y: 91.5
+      z: 5.5
+      yaw: -58.799713
+      pitch: 8.8500185
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#0072FFꜱ&#137CFFᴜ&#2787FFʀ&#3A91FFᴠ&#4E9CFFɪ&#61A6FFᴠ&#75B1FFᴀ&#88BBFFʟ &#A1CCFFʟ&#B5D6FFᴏ&#C8E1FFʙ&#DCEDFFʙ&#F0F8FFʏ'
+    - (1.21.11)
+    - '&r'
+    - '&fꜱᴇᴀꜱᴏɴ:&f &#FF00551'
+    - '&fᴏɴʟɪɴᴇ ᴘʟᴀʏᴇʀꜱ: %server_online_terraworld%'
+    - 'ꜱᴛᴀᴛᴜꜱ: &#00FF66ᴏ&#22F660ɴ&#44ED5Bʟ&#66E455ɪ&#88DB50ɴ&#A9D24Aᴇ'
+    - '&r'
+    - '&#0072FF» &fᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴊᴏɪɴ &#0072FF«'
+    text_shadow: true
+    see_through: true
+    text_alignment: center
+    update_text_interval: -1
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: vertical
+    background: transparent
+  crazycrates-6:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 69.5
+      y: 36.5
+      z: 133.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <bold><black>Eternal Crate</black></bold>
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  crazycrates-9:
+    type: TEXT
+    location:
+      world: Lobby
+      x: 64.5
+      y: 36.5
+      z: 135.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <bold><red>Advanced Crate</red></bold>
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
