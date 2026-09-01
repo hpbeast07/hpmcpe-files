@@ -26,16 +26,53 @@
 #   amount: 200
 
 tags:
+  hexsupport: # 1.16+ server is required for hex colors to work.
+    # tags won't animate if there are only one string tag in the list.
+    tag:
+    - '&8[&#afe4a4&lH&#b1cdb1&le&#b3b6bd&lx&#b59fca&lC&#b688d7&lo&#b871e3&ll&#ba5af0&lo&#bc43fd&lr&8]'
+    permission: supremetags.tag.hex
+    description:
+    - '&7This plugin supports normal/hex colors'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8[&#afe4a4&lH&#b1cdb1&le&#b3b6bd&lx&#b59fca&lC&#b688d7&lo&#b871e3&ll&#ba5af0&lo&#bc43fd&lr&8]'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 1
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8[&#afe4a4&lH&#b1cdb1&le&#b3b6bd&lx&#b59fca&lC&#b688d7&lo&#b871e3&ll&#ba5af0&lo&#bc43fd&lr&8]
+        &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: CUSTOM # Available eco types: [VAULT, PLAYERPOINTS, EXP_LEVELS, COINSENGINE-currencyhere, CUSTOM]
+      take-cmd: eco take %player% %amount%
+      condition: '%vault_eco_balance% >= %amount%' # requires placeholderapi
+      amount: 200
   santa: # Christmas themed tag, shows in the Xmas category.
     tag:
-    - '&#FF0000s&#D94000ᴀ&#B38000ɴ&#8DBF00ᴛ&#66FF00ᴀ'
+    - '&8[&c&lSanta&8]'
     permission: supremetags.tag.santa
     description:
     - '&7ho ho hooooooo!'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#FF0000s&#D94000ᴀ&#B38000ɴ&#8DBF00ᴛ&#66FF00ᴀ'
+      nopermission: '&cYou do not have any permission to use &8[&c&lSanta&8]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: holiday
     order: 2
@@ -47,7 +84,7 @@ tags:
       white-santa:
         enabled: true
         tag:
-        - '&#FF0000s&#D94000ᴀ&#B38000ɴ&#8DBF00ᴛ&#66FF00ᴀ'
+        - '&f[&cSanta&f]'
         item:
           locked:
             material: BARRIER
@@ -75,16 +112,14 @@ tags:
       amount: 200
   kill_master: # Christmas themed tag, shows in the Xmas category.
     tag:
-    - '&#800000ᴋ&#A00000ɪ&#C00000ʟ&#E00000ʟ&#FF0000ᴇ&#FF2020ʀ &#FF4040ᴍ&#FF6060ᴀ&#FF8080s&#FFA0A0ᴛ&#FFC0C0ᴇ&#FFE0E0ʀ&#808080:
-      &#FFFFFF%statistic_player_kills%'
+    - '&8[&4&lKiller Master: &f%statistic_player_kills%&8]'
     permission: supremetags.tag.killer
     description:
     - '&cRewarded for being the best pvper!'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#800000ᴋ&#A00000ɪ&#C00000ʟ&#E00000ʟ&#FF0000ᴇ&#FF2020ʀ
-        &#FF4040ᴍ&#FF6060ᴀ&#FF8080s&#FFA0A0ᴛ&#FFC0C0ᴇ&#FFE0E0ʀ'
+      nopermission: '&cYou do not have any permission to use &8[&4&lKiller Master&8]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: achivements
     order: 3
@@ -96,8 +131,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#800000ᴋ&#A00000ɪ&#C00000ʟ&#E00000ʟ&#FF0000ᴇ&#FF2020ʀ &#FF4040ᴍ&#FF6060ᴀ&#FF8080s&#FFA0A0ᴛ&#FFC0C0ᴇ&#FFE0E0ʀ&#808080
-        &f&lVoucher'
+      displayname: '&8[&4&lKiller Master&8] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -111,14 +145,14 @@ tags:
       amount: 200
   vipplus: # vip plus tag, this comes with multi different varients.
     tag:
-    - '&#00FFFFᴠ&#33EECCɪ&#66DDBBᴘ&#FFFF00+'
+    - '&a[VIP+]'
     permission: supremetags.tag.vip
     description:
     - '&aVIP donator tag!'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#00FFFFᴠ&#33EECCɪ&#66DDBBᴘ&#FFFF00+'
+      nopermission: '&cYou do not have any permission to use &a[VIP+]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: achivements
     order: 4
@@ -127,10 +161,101 @@ tags:
     custom-model-data: 0
     display-item: NAME_TAG
     animated-tag-speed: 10 # in ticks
+    variants:
+      vipplus_blue:
+        enabled: true
+        tag:
+        - '&a[VIP&b+&a]'
+        description:
+        - '&aAqua VIP for VIP+'
+        item:
+          locked:
+            material: BARRIER
+            displayname: '&7Variant: %tag%'
+          unlocked:
+            material: NAME_TAG
+            displayname: '&7Variant: %tag%'
+        permission: supremetags.tag.vip.blue
+        rarity: common
+      vipplus_red:
+        enabled: true
+        tag:
+        - '&a[VIP&c+&a]'
+        description:
+        - '&aRed VIP for VIP+'
+        item:
+          locked:
+            material: BARRIER
+            displayname: '&7Variant: %tag%'
+          unlocked:
+            material: NAME_TAG
+            displayname: '&7Variant: %tag%'
+        permission: supremetags.tag.vip.red
+        rarity: rare
+      vipplus_gold:
+        enabled: true
+        tag:
+        - '&a[VIP&6+&a]'
+        description:
+        - '&aGold VIP for VIP+'
+        item:
+          locked:
+            material: BARRIER
+            displayname: '&7Variant: %tag%'
+          unlocked:
+            material: NAME_TAG
+            displayname: '&7Variant: %tag%'
+        permission: supremetags.tag.vip.gol
+        rarity: uncommon
+      vipplus_pink:
+        enabled: true
+        tag:
+        - '&a[VIP&d+&a]'
+        description:
+        - '&aPink VIP for VIP+'
+        item:
+          locked:
+            material: BARRIER
+            displayname: '&7Variant: %tag%'
+          unlocked:
+            material: NAME_TAG
+            displayname: '&7Variant: %tag%'
+        permission: supremetags.tag.vip.pin
+        rarity: common
+      vipplus_black:
+        enabled: true
+        tag:
+        - '&a[VIP&0+&a]'
+        description:
+        - '&aBlack VIP for VIP+'
+        item:
+          locked:
+            material: BARRIER
+            displayname: '&7Variant: %tag%'
+          unlocked:
+            material: NAME_TAG
+            displayname: '&7Variant: %tag%'
+        permission: supremetags.tag.vip.bla
+        rarity: common
+      vipplus_yellow:
+        enabled: true
+        tag:
+        - '&a[VIP&e+&a]'
+        description:
+        - '&aYellow VIP for VIP+'
+        item:
+          locked:
+            material: BARRIER
+            displayname: '&7Variant: %tag%'
+          unlocked:
+            material: NAME_TAG
+            displayname: '&7Variant: %tag%'
+        permission: supremetags.tag.vip.yel
+        rarity: common
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#00FFFFᴠ&#33EECCɪ&#66DDBBᴘ&#FFFF00+ &f&lVoucher'
+      displayname: '&a[VIP+] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -144,14 +269,14 @@ tags:
       amount: 200
   epic:
     tag:
-    - '&#6A359Cᴇ&#9323B5ᴘ&#BD11CEɪ&#E600E7ᴄ'
+    - '&8&l[&5&lEpic&8&l]'
     permission: supremetags.tag.epic
     description:
     - '&7&oClick to select &7&l&oEpic &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#6A359Cᴇ&#9323B5ᴘ&#BD11CEɪ&#E600E7ᴄ'
+      nopermission: '&cYou do not have any permission to use &8[&5&lEpic&8]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 5
@@ -163,7 +288,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#6A359Cᴇ&#9323B5ᴘ&#BD11CEɪ&#E600E7ᴄ &f&lVoucher'
+      displayname: '&8&l[&5&lEpic&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -177,14 +302,14 @@ tags:
       amount: 200
   gg:
     tag:
-    - '&#FF8C00ɢ&#FFD700ɢ'
+    - '&8&l[&e&lGG&8&l]'
     permission: supremetags.tag.GG
     description:
     - '&7&oClick to select &7&l&oGG &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#FF8C00ɢ&#FFD700ɢ'
+      nopermission: '&cYou do not have any permission to use &8[&e&lGGa&8]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 6
@@ -196,7 +321,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#FF8C00ɢ&#FFD700ɢ &f&lVoucher'
+      displayname: '&8&l[&e&lGG&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -210,14 +335,14 @@ tags:
       amount: 200
   banned:
     tag:
-    - '&#2B2B2Bʙ&#4A1515ᴀ&#690000ɴ&#8E0000ɴ&#B30000ᴇ&#D80000ᴅ'
+    - '&8&l[&c&lBanned&8&l]'
     permission: supremetags.tag.Banned
     description:
     - '&7&oClick to select &7&l&oBanned &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#2B2B2Bʙ&#4A1515ᴀ&#690000ɴ&#8E0000ɴ&#B30000ᴇ&#D80000ᴅ'
+      nopermission: '&cYou do not have any permission to use &8[&c&lBanned&8]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 7
@@ -229,7 +354,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#2B2B2Bʙ&#4A1515ᴀ&#690000ɴ&#8E0000ɴ&#B30000ᴇ&#D80000ᴅ &f&lVoucher'
+      displayname: '&8&l[&c&lBanned&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -243,14 +368,14 @@ tags:
       amount: 200
   toxic:
     tag:
-    - '&#1B4D00ᴛ&#327A00ᴏ&#49A700x&#5FD400ɪ&#76FF00ᴄ'
+    - '&8&l[&2&lToxic&8&l]'
     permission: supremetags.tag.Toxic
     description:
     - '&7&oClick to select &7&l&oToxic &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#1B4D00ᴛ&#327A00ᴏ&#49A700x&#5FD400ɪ&#76FF00ᴄ'
+      nopermission: '&cYou do not have any permission to use &8[&2&lToxic&8]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 8
@@ -262,7 +387,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#1B4D00ᴛ&#327A00ᴏ&#49A700x&#5FD400ɪ&#76FF00ᴄ &f&lVoucher'
+      displayname: '&8&l[&2&lToxic&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -276,14 +401,14 @@ tags:
       amount: 200
   heart:
     tag:
-    - '&#880808ʜ&#B22222ᴇ&#E0115Fᴀ&#FF69B4ʀ&#FFC0CBᴛ'
+    - '&8&l<&c&l♥&8&l>'
     permission: supremetags.tag.Heart
     description:
     - '&7&oClick to select &7&l&oHeart &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#880808ʜ&#B22222ᴇ&#E0115Fᴀ&#FF69B4ʀ&#FFC0CBᴛ'
+      nopermission: '&cYou do not have any permission to use &8&l<&c&l♥&8&l>'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 9
@@ -295,7 +420,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#880808ʜ&#B22222ᴇ&#E0115Fᴀ&#FF69B4ʀ&#FFC0CBᴛ &f&lVoucher'
+      displayname: '&8&l<&c&l♥&8&l> &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -309,14 +434,14 @@ tags:
       amount: 200
   star:
     tag:
-    - '&#DAA520s&#ECC22Dᴛ&#FDE039ᴀ&#FFF9A4ʀ'
+    - '&8&l<&6&l★&8&l>'
     permission: supremetags.tag.Star
     description:
     - '&7&oClick to select &7&l&oStar &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#DAA520s&#ECC22Dᴛ&#FDE039ᴀ&#FFF9A4ʀ'
+      nopermission: '&cYou do not have any permission to use &8&l<&6&l★&8&l>'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 10
@@ -328,7 +453,73 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#DAA520s&#ECC22Dᴛ&#FDE039ᴀ&#FFF9A4ʀ &f&lVoucher'
+      displayname: '&8&l<&6&l★&8&l> &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: VAULT
+      amount: 200
+  star2:
+    tag:
+    - '&8&l<&6&l☆&8&l>'
+    permission: supremetags.tag.Star2
+    description:
+    - '&7&oClick to select &7&l&oStar V2 &7&oTag'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8&l<&6&l☆&8&l>'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 11
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8&l<&6&l☆&8&l> &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: VAULT
+      amount: 200
+  star3:
+    tag:
+    - '&8&l<&6&l✰&8&l>'
+    permission: supremetags.tag.Star3
+    description:
+    - '&7&oClick to select &7&l&oStar V3 &7&oTag'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8&l<&6&l✰&8&l>'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 12
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8&l<&6&l✰&8&l> &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -342,14 +533,14 @@ tags:
       amount: 200
   flower:
     tag:
-    - '&#FFC0CBғ&#FF9DB2ʟ&#FF7A99ᴏ&#FF5780ᴡ&#FF3467ᴇ&#FF114Eʀ'
+    - '&8&l<&d&l❀&8&l>'
     permission: supremetags.tag.Flower
     description:
     - '&7&oClick to select &7&l&oFlower &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#FFC0CBғ&#FF9DB2ʟ&#FF7A99ᴏ&#FF5780ᴡ&#FF3467ᴇ&#FF114Eʀ'
+      nopermission: '&cYou do not have any permission to use &8&l<&d&l❀&8&l>'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 13
@@ -361,7 +552,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#FFC0CBғ&#FF9DB2ʟ&#FF7A99ᴏ&#FF5780ᴡ&#FF3467ᴇ&#FF114Eʀ &f&lVoucher'
+      displayname: '&8&l<&d&l❀&8&l> &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -372,17 +563,50 @@ tags:
     economy:
       enabled: false
       type: VAULT
-      amount: 200x
+      amount: 200
+  starcircle:
+    tag:
+    - '&8&l<&d&l✪&8&l>'
+    permission: supremetags.tag.StarCircle
+    description:
+    - '&7&oClick to select &7&l&oStarCircle &7&oTag'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8&l<&d&l✪&8&l>'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 14
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8&l<&d&l✪&8&l> &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: VAULT
+      amount: 200
   hacker:
     tag:
-    - '&#0D0208ʜ&#003B00ᴀ&#008F11ᴄ&#00FF41ᴋ&#008F11ᴇ&#003B00ʀ'
+    - '&8&l[&a&lHacker&8&l]'
     permission: supremetags.tag.Hacker
     description:
     - '&7&oClick to select &7&l&oHacker &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#0D0208ʜ&#003B00ᴀ&#008F11ᴄ&#00FF41ᴋ&#008F11ᴇ&#003B00ʀ'
+      nopermission: '&cYou do not have any permission to use &8&l[&a&lHacker&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 15
@@ -394,7 +618,40 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#0D0208ʜ&#003B00ᴀ&#008F11ᴄ&#00FF41ᴋ&#008F11ᴇ&#003B00ʀ &f&lVoucher'
+      displayname: '&8&l[&a&lHacker&8&l] &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: VAULT
+      amount: 200
+  umbrella:
+    tag:
+    - '&8&l<&b&l☂&8&l>'
+    permission: supremetags.tag.Umbrella
+    description:
+    - '&7&oClick to select &7&l&oUmbrella &7&oTag'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8&l<&b&l☂&8&l>'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 16
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8&l<&b&l☂&8&l> &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -408,14 +665,14 @@ tags:
       amount: 200
   fire:
     tag:
-    - '&#801100ғ&#B62203ɪ&#D73502ʀ&#FC6400ᴇ'
+    - '&8&l[&6&lFi&c&lre&8&l]'
     permission: supremetags.tag.Fire
     description:
     - '&7&oClick to select &7&l&oFire &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#801100ғ&#B62203ɪ&#D73502ʀ&#FC6400ᴇ'
+      nopermission: '&cYou do not have any permission to use &8&l[&6&lFi&c&lre&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 17
@@ -427,7 +684,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#801100ғ&#B62203ɪ&#D73502ʀ&#FC6400ᴇ &f&lVoucher'
+      displayname: '&8&l[&6&lFi&c&lre&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -441,14 +698,14 @@ tags:
       amount: 200
   water:
     tag:
-    - '&#041C32ᴡ&#064663ᴀ&#00A6FBᴛ&#00F5FFᴇ&#C4F1FFʀ'
+    - '&8&l[&9&lWa&b&lter&8&l]'
     permission: supremetags.tag.Water
     description:
     - '&7&oClick to select &7&l&oWater &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#041C32ᴡ&#064663ᴀ&#00A6FBᴛ&#00F5FFᴇ&#C4F1FFʀ'
+      nopermission: '&cYou do not have any permission to use &8&l[&9&lWa&b&lter&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 18
@@ -460,7 +717,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#041C32ᴡ&#064663ᴀ&#00A6FBᴛ&#00F5FFᴇ&#C4F1FFʀ &f&lVoucher'
+      displayname: '&8&l[&9&lWa&b&lter&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -474,14 +731,14 @@ tags:
       amount: 200
   magic:
     tag:
-    - '&8&l[&5&lMagic&8&l]&#4B0082ᴍ&#6A1B9Aᴀ&#8E24AAɢ&#AB47BCɪ&#CE93D8ᴄ'
+    - '&8&l[&5&lMagic&8&l]'
     permission: supremetags.tag.Magic
     description:
     - '&7&oClick to select &7&l&oMagic &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#4B0082ᴍ&#6A1B9Aᴀ&#8E24AAɢ&#AB47BCɪ&#CE93D8ᴄ'
+      nopermission: '&cYou do not have any permission to use &8&l[&5&lMagic&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 19
@@ -493,7 +750,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#4B0082ᴍ&#6A1B9Aᴀ&#8E24AAɢ&#AB47BCɪ&#CE93D8ᴄ &f&lVoucher'
+      displayname: '&8&l[&5&lMagic&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -505,16 +762,16 @@ tags:
       enabled: false
       type: VAULT
       amount: 200
-  light:
+  l:
     tag:
-    - '&#FFD700ʟ&#FFE140ɪ&#FFF080ɢ&#FFFACDʜ&#FFFFFFᴛ'
-    permission: supremetags.tag.Light
+    - '&8&l[&c&lL&8&l]'
+    permission: supremetags.tag.L
     description:
     - '&7&oClick to select &7&l&oL &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#FFD700ʟ&#FFE140ɪ&#FFF080ɢ&#FFFACDʜ&#FFFFFFᴛ'
+      nopermission: '&cYou do not have any permission to use &8&l[&c&lL&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 20
@@ -526,7 +783,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#FFD700ʟ&#FFE140ɪ&#FFF080ɢ&#FFFACDʜ&#FFFFFFᴛ &f&lVoucher'
+      displayname: '&8&l[&c&lL&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -538,16 +795,49 @@ tags:
       enabled: false
       type: VAULT
       amount: 200
-  noob:
+  vape:
     tag:
-    - '&#4A4A4Aɴ&#737373ᴏ&#9C9C9Cᴏ&#C5C5C5ʙ'
-    permission: supremetags.tag.Noob
+    - '&8&l[&9&lVape&8&l]'
+    permission: supremetags.tag.Vape
+    description:
+    - '&7&oClick to select &7&l&oVape &7&oTag'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8&l[&9&lVape&8&l]'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 21
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8&l[&9&lVape&8&l] &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: VAULT
+      amount: 200
+  papiphulo:
+    tag:
+    - '&8&l[&d&lPapiChulo&8&l]'
+    permission: supremetags.tag.PapiChulo
     description:
     - '&7&oClick to select &7&l&oPapiChulo &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#4A4A4Aɴ&#737373ᴏ&#9C9C9Cᴏ&#C5C5C5ʙ'
+      nopermission: '&cYou do not have any permission to use &8&l[&d&lPapiChulo&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 22
@@ -559,7 +849,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#4A4A4Aɴ&#737373ᴏ&#9C9C9Cᴏ&#C5C5C5ʙ &f&lVoucher'
+      displayname: '&8&l[&d&lPapiChulo&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -573,16 +863,14 @@ tags:
       amount: 200
   yinandyang:
     tag:
-    - '&#000000☯ &#000000ʏ&#303030ɪ&#606060ɴ &#909090ᴀ&#C00000ɴ&#E0E0E0ᴅ &#FFFFFFʏ&#FFFFFFᴀ&#FFFFFFɴ&#FFFFFFɢ
-      &#000000☯'
+    - '&8&l<&f&l☯&8&l>'
     permission: supremetags.tag.YinAndYang
     description:
     - '&7&oClick to select &7&l&o☯ &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#000000☯ &#000000ʏ&#303030ɪ&#606060ɴ
-        &#909090ᴀ&#C00000ɴ&#E0E0E0ᴅ &#FFFFFFʏ&#FFFFFFᴀ&#FFFFFFɴ&#FFFFFFɢ &#000000☯'
+      nopermission: '&cYou do not have any permission to use &8&l<&f&l☯&8&l>'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 23
@@ -594,8 +882,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#000000☯ &#000000ʏ&#303030ɪ&#606060ɴ &#909090ᴀ&#C00000ɴ&#E0E0E0ᴅ
-        &#FFFFFFʏ&#FFFFFFᴀ&#FFFFFFɴ&#FFFFFFɢ &#000000☯ &f&lVoucher'
+      displayname: '&8&l<&f&l☯&8&l> &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -609,14 +896,14 @@ tags:
       amount: 200
   rich:
     tag:
-    - '&#004D00ʀ&#008000ɪ&#00B300ᴄ&#00E600ʜ'
+    - '&8&l[&2&lRIC&6&lH&8&l]'
     permission: supremetags.tag.Rich
     description:
     - '&7&oClick to select &7&l&oRich &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#004D00ʀ&#008000ɪ&#00B300ᴄ&#00E600ʜ'
+      nopermission: '&cYou do not have any permission to use &8&l[&2&lRIC&6&lH&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 24
@@ -628,7 +915,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#004D00ʀ&#008000ɪ&#00B300ᴄ&#00E600ʜ &f&lVoucher'
+      displayname: '&8&l[&2&lRIC&6&lH&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -642,15 +929,14 @@ tags:
       amount: 200
   parkour:
     tag:
-    - '&#00BFFFᴘ&#28D2E2ᴀ&#51E5C5ʀ&#79F8A8ᴋ&#A1FF8Bᴏ&#C9FF6Eᴜ&#F2FF51ʀ &#FFD700ᴋ&#FFE133ɪ&#FFEC66ɴ&#FFF799ɢ'
+    - '&8&l[&7&lParkour&8&l]'
     permission: supremetags.tag.Parkour
     description:
     - '&7&oClick to select &7&l&oParkour &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#00BFFFᴘ&#28D2E2ᴀ&#51E5C5ʀ&#79F8A8ᴋ&#A1FF8Bᴏ&#C9FF6Eᴜ&#F2FF51ʀ
-        &#FFD700ᴋ&#FFE133ɪ&#FFEC66ɴ&#FFF799ɢ'
+      nopermission: '&cYou do not have any permission to use &8&l[&7&lParkour&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 25
@@ -662,8 +948,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#00BFFFᴘ&#28D2E2ᴀ&#51E5C5ʀ&#79F8A8ᴋ&#A1FF8Bᴏ&#C9FF6Eᴜ&#F2FF51ʀ
-        &#FFD700ᴋ&#FFE133ɪ&#FFEC66ɴ&#FFF799ɢ &f&lVoucher'
+      displayname: '&8&l[&7&lParkour&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -677,15 +962,14 @@ tags:
       amount: 200
   ultra:
     tag:
-    - '&#D3D3D3ᴜ&#E0E0E0ʟ&#EEEEEEᴛ&#FFFFFFʀ&#D1F2FFᴀ &#A3E4FFɪ&#75D7FFɴ&#47C9FFs&#19BCFFᴛ&#19BCFFɪ&#47C9FFɴ&#75D7FFᴄ&#A3E4FFᴛ'
+    - '&8&l[&b&lUltra&8&l]'
     permission: supremetags.tag.Ultra
     description:
     - '&7&oClick to select &7&l&oUltra &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#D3D3D3ᴜ&#E0E0E0ʟ&#EEEEEEᴛ&#FFFFFFʀ&#D1F2FFᴀ
-        &#A3E4FFɪ&#75D7FFɴ&#47C9FFs&#19BCFFᴛ&#19BCFFɪ&#47C9FFɴ&#75D7FFᴄ&#A3E4FFᴛ'
+      nopermission: '&cYou do not have any permission to use &8&l[&b&lUltra&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 26
@@ -697,8 +981,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#D3D3D3ᴜ&#E0E0E0ʟ&#EEEEEEᴛ&#FFFFFFʀ&#D1F2FFᴀ &#A3E4FFɪ&#75D7FFɴ&#47C9FFs&#19BCFFᴛ&#19BCFFɪ&#47C9FFɴ&#75D7FFᴄ&#A3E4FFᴛ
-        &f&lVoucher'
+      displayname: '&8&l[&b&lUltra&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -716,14 +999,14 @@ tags:
       amount: 200
   mega:
     tag:
-    - '&#0021FFᴍ&#0066FFᴇ&#00ABFFɢ&#00F0FFᴀ'
+    - '&8&l[&d&lMega&8&l]'
     permission: supremetags.tag.Mega
     description:
     - '&7&oClick to select &7&l&oMega &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#0021FFᴍ&#0066FFᴇ&#00ABFFɢ&#00F0FFᴀ'
+      nopermission: '&cYou do not have any permission to use &8&l[&d&lMega&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 27
@@ -735,7 +1018,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#0021FFᴍ&#0066FFᴇ&#00ABFFɢ&#00F0FFᴀ &f&lVoucher'
+      displayname: '&8&l[&d&lMega&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -749,14 +1032,14 @@ tags:
       amount: 200
   pro:
     tag:
-    - '&#E5E5E5ᴘ&#B3C6FFʀ&#80A7FFᴏ'
+    - '&8&l[&a&lPro&8&l]'
     permission: supremetags.tag.Pro
     description:
     - '&7&oClick to select &7&l&oPro &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#E5E5E5ᴘ&#B3C6FFʀ&#80A7FFᴏ'
+      nopermission: '&cYou do not have any permission to use &8&l[&a&lPro&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 28
@@ -768,7 +1051,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#E5E5E5ᴘ&#B3C6FFʀ&#80A7FFᴏ &f&lVoucher'
+      displayname: '&8&l[&a&lPro&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -782,14 +1065,14 @@ tags:
       amount: 200
   professional:
     tag:
-    - '&#2C3E50ᴘ&#395264ʀ&#476678ᴏ&#547A8Cғ&#618E9Fᴇ&#6FA2B3s&#7CB6C7s&#8ACAD8ɪ&#97DDEBᴏ&#A5F1FFɴ&#A5F1FFᴀ&#A5F1FFʟ'
+    - '&8[&b&lProfessional&8]'
     permission: supremetags.tag.Professional
     description:
     - '&7&oClick to select &7&l&oProfessional &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#2C3E50ᴘ&#395264ʀ&#476678ᴏ&#547A8Cғ&#618E9Fᴇ&#6FA2B3s&#7CB6C7s&#8ACAD8ɪ&#97DDEBᴏ&#A5F1FFɴ&#A5F1FFᴀ&#A5F1FFʟ'
+      nopermission: '&cYou do not have any permission to use &8&l[&b&lProfessional&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 29
@@ -801,8 +1084,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&7&oClick to select &#2C3E50ᴘ&#395264ʀ&#476678ᴏ&#547A8Cғ&#618E9Fᴇ&#6FA2B3s&#7CB6C7s&#8ACAD8ɪ&#97DDEBᴏ&#A5F1FFɴ&#A5F1FFᴀ&#A5F1FFʟ
-        &f&lVoucher'
+      displayname: '&7&oClick to select &7&l&oProfessional &7&oTag &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -816,14 +1098,14 @@ tags:
       amount: 200
   donator:
     tag:
-    - '&#00A86Bᴅ&#1BAE84ᴏ&#37B49Dɴ&#52B9B6ᴀ&#6DBFCEᴛ&#89C5E7ᴏ&#A4CBEFʀ'
+    - '&8[&aDon&2ator&8]'
     permission: supremetags.tag.Donator
     description:
     - '&7&oClick to select &7&l&oDonator &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#00A86Bᴅ&#1BAE84ᴏ&#37B49Dɴ&#52B9B6ᴀ&#6DBFCEᴛ&#89C5E7ᴏ&#A4CBEFʀ'
+      nopermission: '&cYou do not have any permission to use &8&l[&aDon&2ator&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 30
@@ -835,8 +1117,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#00A86Bᴅ&#1BAE84ᴏ&#37B49Dɴ&#52B9B6ᴀ&#6DBFCEᴛ&#89C5E7ᴏ&#A4CBEFʀ
-        &f&lVoucher'
+      displayname: '&8[&aDon&2ator&8] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -848,17 +1129,16 @@ tags:
       enabled: false
       type: VAULT
       amount: 200
-  teamrocket:
+  teamkong:
     tag:
-    - '&#333333ᴛ&#412B2Bᴇ&#502323ᴀ&#5E1A1Aᴍ &#FF0000ʀ&#E60000ᴏ&#CC0000ᴄ&#B30000ᴋ&#990000ᴇ&#800000ᴛ'
-    permission: supremetags.tag.TeamRocket
+    - '&8&l[&9&lTeamKong&8&l]'
+    permission: supremetags.tag.TeamKong
     description:
-    - '&7&oClick to select &7&l&oRocket &7&oTag'
+    - '&7&oClick to select &7&l&oKong &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#333333ᴛ&#412B2Bᴇ&#502323ᴀ&#5E1A1Aᴍ
-        &#FF0000ʀ&#E60000ᴏ&#CC0000ᴄ&#B30000ᴋ&#990000ᴇ&#800000ᴛ'
+      nopermission: '&cYou do not have any permission to use &8&l[&9&lTeamKong&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 31
@@ -870,8 +1150,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#333333ᴛ&#412B2Bᴇ&#502323ᴀ&#5E1A1Aᴍ &#FF0000ʀ&#E60000ᴏ&#CC0000ᴄ&#B30000ᴋ&#990000ᴇ&#800000ᴛ
-        &f&lVoucher'
+      displayname: '&8&l[&9&lTeamKong&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -883,17 +1162,16 @@ tags:
       enabled: false
       type: VAULT
       amount: 200
-  teamakatsuki:
+  teamgodzilla:
     tag:
-    - '&#000000ᴛ&#0E0000ᴇ&#1C0000ᴀ&#2A0000ᴍ &#400000ᴀ&#6B0000ᴋ&#960000ᴀ&#C10000ᴛ&#EC0000s&#FF1111ᴜ&#FF4444ᴋ&#FF7777ɪ'
-    permission: supremetags.tag.TeamAkatsuki
+    - '&8&l[&6&lTeamGodzilla&8&l]'
+    permission: supremetags.tag.TeamGodzilla
     description:
-    - '&7&oClick to select &7&l&oAkatsuki &7&oTag'
+    - '&7&oClick to select &7&l&oGodzilla &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#000000ᴛ&#0E0000ᴇ&#1C0000ᴀ&#2A0000ᴍ
-        &#400000ᴀ&#6B0000ᴋ&#960000ᴀ&#C10000ᴛ&#EC0000s&#FF1111ᴜ&#FF4444ᴋ&#FF7777ɪ'
+      nopermission: '&cYou do not have any permission to use &8&l[&6&lTeamGodzilla&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 32
@@ -905,8 +1183,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#000000ᴛ&#0E0000ᴇ&#1C0000ᴀ&#2A0000ᴍ &#400000ᴀ&#6B0000ᴋ&#960000ᴀ&#C10000ᴛ&#EC0000s&#FF1111ᴜ&#FF4444ᴋ&#FF7777ɪ
-        &f&lVoucher'
+      displayname: '&8&l[&6&lTeamGodzilla&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -920,14 +1197,14 @@ tags:
       amount: 200
   experienced:
     tag:
-    - '&#434343ᴇ&#3B4E63x&#345A83ᴘ&#2C65A3ᴇ&#2571C3ʀ&#1D7CE3ɪ&#1687FFᴇ&#54A3FFɴ&#92C0FFᴄ&#D0DCFFᴇ&#FFFFFFᴅ'
+    - '&8&l[&3&lExperienced&8&l]'
     permission: supremetags.tag.Experienced
     description:
     - '&7&oClick to select &7&l&oExperienced &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#434343ᴇ&#3B4E63x&#345A83ᴘ&#2C65A3ᴇ&#2571C3ʀ&#1D7CE3ɪ&#1687FFᴇ&#54A3FFɴ&#92C0FFᴄ&#D0DCFFᴇ&#FFFFFFᴅ'
+      nopermission: '&cYou do not have any permission to use &8&l[&3&lExperience&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 33
@@ -939,8 +1216,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#434343ᴇ&#3B4E63x&#345A83ᴘ&#2C65A3ᴇ&#2571C3ʀ&#1D7CE3ɪ&#1687FFᴇ&#54A3FFɴ&#92C0FFᴄ&#D0DCFFᴇ&#FFFFFFᴅ
-        &f&lVoucher'
+      displayname: '&8&l[&3&lExperienced&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -954,14 +1230,14 @@ tags:
       amount: 200
   flash:
     tag:
-    - '&#FFD700ғ&#FFEE4Dʟ&#FFFF99ᴀ&#F2F2F2s&#FFFFFFʜ'
+    - '&8&l[&c&lFla&e&lsh&8&l]'
     permission: supremetags.tag.Flash
     description:
     - '&7&oClick to select &7&l&oFlash &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#FFD700ғ&#FFEE4Dʟ&#FFFF99ᴀ&#F2F2F2s&#FFFFFFʜ'
+      nopermission: '&cYou do not have any permission to use &8&l[&c&lFla&e&lsh&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 34
@@ -974,7 +1250,7 @@ tags:
     - SPEED:1
     voucher-item:
       material: NAME_TAG
-      displayname: '&#FFD700ғ&#FFEE4Dʟ&#FFFF99ᴀ&#F2F2F2s&#FFFFFFʜ &f&lVoucher'
+      displayname: '&8&l[&c&lFla&e&lsh&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -988,14 +1264,14 @@ tags:
       amount: 200
   superman:
     tag:
-    - '&#0060AAs&#2F509Dᴜ&#5E418Fᴘ&#8D3182ᴇ&#BD2175ʀ&#EC1267ᴍ&#E20025ᴀ&#E20025ɴ'
+    - '&8&l[&9&lSuper&c&lman&8&l]'
     permission: supremetags.tag.Superman
     description:
     - '&7&oClick to select &7&l&oSuperman &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#0060AAs&#2F509Dᴜ&#5E418Fᴘ&#8D3182ᴇ&#BD2175ʀ&#EC1267ᴍ&#E20025ᴀ&#E20025ɴ'
+      nopermission: '&cYou do not have any permission to use &8&l[&9&lSuper&c&lman&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 35
@@ -1007,8 +1283,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#0060AAs&#2F509Dᴜ&#5E418Fᴘ&#8D3182ᴇ&#BD2175ʀ&#EC1267ᴍ&#E20025ᴀ&#E20025ɴ
-        &f&lVoucher'
+      displayname: '&8&l[&9&lSuper&c&lman&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -1022,14 +1297,14 @@ tags:
       amount: 200
   booster:
     tag:
-    - '&#FF73FAʙ&#FF8BFBᴏ&#FFA2FCᴏ&#FFBAFDs&#FFD1FEᴛ&#FFE9FFᴇ&#FFFFFFʀ'
+    - '&8&l[&d&lBooster&8&l]'
     permission: supremetags.tag.Booster
     description:
     - '&7&oClick to select &7&l&oBooster &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#FF73FAʙ&#FF8BFBᴏ&#FFA2FCᴏ&#FFBAFDs&#FFD1FEᴛ&#FFE9FFᴇ&#FFFFFFʀ'
+      nopermission: '&cYou do not have any permission to use &8&l[&d&lBooster&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 36
@@ -1041,8 +1316,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#FF73FAʙ&#FF8BFBᴏ&#FFA2FCᴏ&#FFBAFDs&#FFD1FEᴛ&#FFE9FFᴇ&#FFFFFFʀ
-        &f&lVoucher'
+      displayname: '&8&l[&d&lBooster&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -1056,14 +1330,14 @@ tags:
       amount: 200
   elite:
     tag:
-    - '&#000080ᴇ&#0040A0ʟ&#0080C0ɪ&#00BFE0ᴛ&#00FFFFᴇ'
+    - '&8&l[&f&lElite&8&l]'
     permission: supremetags.tag.Elite
     description:
     - '&7&oClick to select &7&l&oElite &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#000080ᴇ&#0040A0ʟ&#0080C0ɪ&#00BFE0ᴛ&#00FFFFᴇ'
+      nopermission: '&cYou do not have any permission to use &8&l[&f&lElite&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 37
@@ -1075,7 +1349,40 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#000080ᴇ&#0040A0ʟ&#0080C0ɪ&#00BFE0ᴛ&#00FFFFᴇ &f&lVoucher'
+      displayname: '&8&l[&f&lElite&8&l] &f&lVoucher'
+      custom-model-data: 0
+      glow: true
+      lore:
+      - '&7&m-----------------------------'
+      - '&eClick to equip!'
+      - '&7&m-----------------------------'
+    rarity: common
+    economy:
+      enabled: false
+      type: VAULT
+      amount: 200
+  superdonator:
+    tag:
+    - '&8&l[&a&lSuper&e&lDonator&8&l]'
+    permission: supremetags.tag.SuperDonator
+    description:
+    - '&7&oClick to select &7&l&oSuperDonator &7&oTag'
+    custom-placeholders:
+      # %custom-placeholder_<placeholder>%
+      # %supremetags_tag_custom-placeholder_<placeholder>%
+      nopermission: '&cYou do not have any permission to use &8&l[&a&lSuper&e&lDonator&8&l]'
+      wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
+    category: default
+    order: 38
+    withdrawable: true
+    displayname: '&7Tag: %tag%'
+    custom-model-data: 0
+    display-item: NAME_TAG
+    variants: []
+    effects: []
+    voucher-item:
+      material: NAME_TAG
+      displayname: '&8&l[&a&lSuper&e&lDonator&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:
@@ -1089,14 +1396,14 @@ tags:
       amount: 200
   cool:
     tag:
-    - '&#4B0082ᴄ&#4D4DFFᴏ&#4FC7FFᴏ&#52FFFFʟ'
+    - '&8&l[&c&lCool&8&l]'
     permission: supremetags.tag.Cool
     description:
     - '&7&oClick to select &7&l&oCool &7&oTag'
     custom-placeholders:
       # %custom-placeholder_<placeholder>%
       # %supremetags_tag_custom-placeholder_<placeholder>%
-      nopermission: '&cYou do not have any permission to use &#4B0082ᴄ&#4D4DFFᴏ&#4FC7FFᴏ&#52FFFFʟ'
+      nopermission: '&cYou do not have any permission to use &8&l[&c&lCool&8&l]'
       wheretofind: '&eYou find this tag in &e&lExample Crate&e!'
     category: default
     order: 39
@@ -1108,7 +1415,7 @@ tags:
     effects: []
     voucher-item:
       material: NAME_TAG
-      displayname: '&#4B0082ᴄ&#4D4DFFᴏ&#4FC7FFᴏ&#52FFFFʟ &f&lVoucher'
+      displayname: '&8&l[&c&lCool&8&l] &f&lVoucher'
       custom-model-data: 0
       glow: true
       lore:

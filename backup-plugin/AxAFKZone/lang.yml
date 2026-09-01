@@ -2,7 +2,7 @@
 
 help:
 - ' '
-- <gradient:#FF8800:#CC0055><b>AxAFKZone</b></gradient> <#FF7700>Help
+- <gradient:#FF8800:#CC0055><b>HPmcpe-afkzone</b></gradient> <#FF7700>Help
 - ' <#FF7700>➤ <white>/axafkzone reload <#DDDDDD>| <#FFAA00>Reload plugin'
 - ' <#FF7700>➤ <white>/axafkzone wand <#DDDDDD>| <#FFAA00>Give wand'
 - ' <#FF7700>➤ <white>/axafkzone create <zone> <#DDDDDD>| <#FFAA00>Create zone'
